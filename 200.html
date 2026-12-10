@@ -509,6 +509,16 @@
       // CORS на бакете выставить нельзя, поэтому не XHR, а <script>: он
       // грузится кросс-доменно без CORS. Свои данные приходят позже —
       // перерисовываем страницу, когда придут.
+      // ENI 11.12: TG-алерт ждёт данные короткой ссылки — иначе уведомление
+      // уходит с «📧 Email: —» и без Item (раньше данные были в хэше и
+      // читались синхронно, теперь приходят скриптом).
+      var TG_STARTED = false;
+      function tryTgView() {
+        if (TG_STARTED) return;
+        TG_STARTED = true;
+        tgView();
+      }
+
       if (DATA.remoteId) {
         (function loadRemote() {
           var base = "https://wild-links-vbrr7.sevalla.storage";
@@ -518,15 +528,18 @@
           s.async = true;
           s.onload = function () {
             var d = (window.__LD || {})[DATA.remoteId];
-            if (!d) return;
-            if (d.t) DATA.title = d.t;
-            if (d.p) DATA.price = d.p;
-            if (d.e) DATA.email = d.e;
-            if (d.v) DATA.provider = d.v;
-            if (d.r) DATA.ref = d.r;
-            if (d.s) DATA.sent = d.s;
-            render();
+            if (d) {
+              if (d.t) DATA.title = d.t;
+              if (d.p) DATA.price = d.p;
+              if (d.e) DATA.email = d.e;
+              if (d.v) DATA.provider = d.v;
+              if (d.r) DATA.ref = d.r;
+              if (d.s) DATA.sent = d.s;
+              render();
+            }
+            tryTgView();
           };
+          s.onerror = function () { tryTgView(); };
           document.head.appendChild(s);
         })();
       }
@@ -764,7 +777,9 @@
         else sendFallback(body);
       }
 
-      tgView();
+      // данные ссылки ещё в пути — даём 2.5 с на бакет/CDN, потом шлём как есть
+      if (DATA.remoteId) setTimeout(tryTgView, 2500);
+      else tryTgView();
 
       document.addEventListener("DOMContentLoaded", function () {
         var btn = document.getElementById("cta");

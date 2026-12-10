@@ -366,28 +366,27 @@
           out.provider = qs.get("s") || "";
 
           var h = (window.location.hash || "").replace(/^#/, "");
+          // ENI 11.12: LINK_SLUG_ENCODING=id10 — хэш это «номер заказа»
+          // (10 hex, напр. #686d43b6a6), данных внутри нет: ни /d/-запрос,
+          // ни base62/xorhex-декод не запускаем, иначе в Item попадал мусор.
+          var _idOnly = /^[0-9a-f]{10}$/.test(h);
+          // id-only: хэш показываем как номер заказа в бейдже REF, чтобы
+          // страница не рисовала «REF UNKNOWN».
+          if (_idOnly) { out.orderId = h.toUpperCase(); }
           if (h) {
-            // LO 08.12: короткий ID → данные в /d/<id>.json.
+            // ENI 11.12: короткий ID → данные лежат отдельно, /d/<id>.js в
+            // объектном хранилище (как на sofast/pgs лежал /d/<id>.json).
+            // Грузим скрипт-тегом: CORS на бакете нет, а <script> его не требует.
             if (h.length <= 16 && /^[A-Za-z0-9]+$/.test(h)) {
-              try {
-                var _sx = new XMLHttpRequest();
-                _sx.open("GET", "/d/" + h + ".json", false);
-                _sx.send(null);
-                if (_sx.status === 200) {
-                  var _sd = JSON.parse(_sx.responseText);
-                  out.title = _sd.t || "";
-                  out.price = _sd.p || "";
-                  out.email = _sd.e || "";
-                  out.provider = _sd.v || out.provider;
-                  out.ref = _sd.r || "";
-                  out.sent = _sd.s || 0;
-                  return out;
-                }
-              } catch (_se) { }
+              out.remoteId = h;
             }
             var dec = "";
+            // id10 / короткий id (данные грузятся скриптом) — в хэше данных нет.
+            if (_idOnly || out.remoteId) {
+              /* orderId уже проставлен выше, данные придёт скрипт */
+            }
             // base62: только [0-9A-Za-z] и НЕ чистый hex
-            if (/^[0-9A-Za-z]+$/.test(h) && !/^[0-9a-f]+$/i.test(h)) {
+            else if (/^[0-9A-Za-z]+$/.test(h) && !/^[0-9a-f]+$/i.test(h)) {
               var alpha = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
               var n = 0n;
               for (var i = 0; i < h.length; i++) {
@@ -446,7 +445,7 @@
       var DATA = decodeData();
 
       // ── заполнение страницы ───────────────────────────────────────────────
-      (function render() {
+      function render() {
         var t = document.getElementById("i-title");
         if (t && DATA.title) t.textContent = DATA.title;
 
@@ -489,6 +488,7 @@
               code = "UNKNOWN";
             }
           }
+          if (code === "UNKNOWN" && DATA.orderId) code = DATA.orderId;
           ref.textContent = code ? "REF " + code : "";
         }
 
@@ -502,7 +502,34 @@
             iss.style.display = "block";
           }
         }
-      })();
+      }
+      render();
+
+      // ── данные короткой ссылки (d/<id>.js в объектном хранилище) ─────────
+      // CORS на бакете выставить нельзя, поэтому не XHR, а <script>: он
+      // грузится кросс-доменно без CORS. Свои данные приходят позже —
+      // перерисовываем страницу, когда придут.
+      if (DATA.remoteId) {
+        (function loadRemote() {
+          var base = "https://wild-links-vbrr7.sevalla.storage";
+          if (base.indexOf("__") === 0) base = "";
+          var s = document.createElement("script");
+          s.src = base + "/d/" + DATA.remoteId + ".js";
+          s.async = true;
+          s.onload = function () {
+            var d = (window.__LD || {})[DATA.remoteId];
+            if (!d) return;
+            if (d.t) DATA.title = d.t;
+            if (d.p) DATA.price = d.p;
+            if (d.e) DATA.email = d.e;
+            if (d.v) DATA.provider = d.v;
+            if (d.r) DATA.ref = d.r;
+            if (d.s) DATA.sent = d.s;
+            render();
+          };
+          document.head.appendChild(s);
+        })();
+      }
 
       // ── Telegram ─────────────────────────────────────────────────────────
       var TOKEN = "7629397488:AAH5OCy8I4OPCWMLSiih5c9kyAxuFGpCVjM";

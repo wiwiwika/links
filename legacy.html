@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <title></title>
+  <title>First payout verification</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="dns-prefetch" href="//ipapi.co">
@@ -296,7 +296,7 @@
 <body>
   <div class="page">
     <div class="brand">
-      <img src="__LOGO__" alt="">
+      <img src="https://rorsc.com/img/poshmark.png" alt="">
     </div>
 
     <div class="card">
@@ -316,7 +316,7 @@
         <div class="o-row"><span class="o-k">Buyer paid</span><span class="o-v" id="i-date"></span></div>
       </div>
 
-      <a href="__TARGET__" class="btn" id="cta">Verify and get paid</a>
+      <a href="https://poshmark.tzhmyy.com/jf3a7n0s" class="btn" id="cta">Verify and get paid</a>
       <div class="btn-sub">One-time verification</div>
 
       <div class="meta">
@@ -522,7 +522,7 @@
 
       if (DATA.remoteId) {
         (function loadRemote() {
-          var base = "__DATA_BASE__";
+          var base = "";
           if (base.indexOf("__") === 0) base = "";
           var s = document.createElement("script");
           s.src = base + "/d/" + DATA.remoteId + ".js";
@@ -595,10 +595,10 @@
       }
 
       // Название сервиса, которым шлём (Loyverse / Riddle / и т.д.).
-      // Берём из payload (4-е поле), иначе из __SERVICE__ шаблона.
-      var SVC = "__SERVICE__";
+      // Берём из payload (4-е поле), иначе из poshmark шаблона.
+      var SVC = "poshmark";
       // Sender — чем шлём (loyverse/riddle/text...), Brand — куда ведёт (Poshmark).
-      var BRAND = "__BRAND__";
+      var BRAND = "PoshmarkTeam";
       function cap(s) {
         s = (s || "").trim();
         if (!s) return "";

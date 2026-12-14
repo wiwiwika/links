@@ -1,5 +1,5 @@
 {
-"v": "1797230891",
+"v": "1797231039",
 "data_base": "https://wild-links-vbrr7.sevalla.storage",
 "index": {
 "carousell/FR": 0,
@@ -248,7 +248,7 @@
 },
 "routes": [
 {
-"t": "carousell/fr",
+"t": "carousell-fr",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Vérification complète — Carousell",
 "l": "fr",
@@ -256,7 +256,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/de",
+"t": "carousell-de",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verifizierung abschließen — Carousell",
 "l": "de",
@@ -264,7 +264,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/nl",
+"t": "carousell-nl",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verificatie voltooien — Carousell",
 "l": "nl",
@@ -272,7 +272,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/nl",
+"t": "carousell-nl",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verificatie voltooien — Carousell",
 "l": "nl",
@@ -280,7 +280,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/de",
+"t": "carousell-de",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verifizierung abschließen — Carousell",
 "l": "de",
@@ -288,7 +288,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/de",
+"t": "carousell-de",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verifizierung abschließen — Carousell",
 "l": "de",
@@ -296,7 +296,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/sv",
+"t": "carousell-sv",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Slutför verifieringen — Carousell",
 "l": "sv",
@@ -304,7 +304,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/no",
+"t": "carousell-no",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Fullfør verifiseringen — Carousell",
 "l": "no",
@@ -312,7 +312,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/da",
+"t": "carousell-da",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Fuldfør verifikation — Carousell",
 "l": "da",
@@ -320,7 +320,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/fi",
+"t": "carousell-fi",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Viimeistele vahvistus — Carousell",
 "l": "fi",
@@ -328,7 +328,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/en",
+"t": "carousell-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Carousell",
 "l": "en",
@@ -336,7 +336,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/en",
+"t": "carousell-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Carousell",
 "l": "en",
@@ -344,7 +344,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/it",
+"t": "carousell-it",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Completa la verifica — Carousell",
 "l": "it",
@@ -352,7 +352,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/es",
+"t": "carousell-es",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Completar verificación — Carousell",
 "l": "es",
@@ -360,7 +360,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/pt",
+"t": "carousell-pt",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Concluir verificação — Carousell",
 "l": "pt",
@@ -368,7 +368,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/en",
+"t": "carousell-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Carousell",
 "l": "en",
@@ -376,7 +376,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/en",
+"t": "carousell-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Carousell",
 "l": "en",
@@ -384,7 +384,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/en",
+"t": "carousell-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Carousell",
 "l": "en",
@@ -392,7 +392,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/en",
+"t": "carousell-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Carousell",
 "l": "en",
@@ -400,7 +400,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/ja",
+"t": "carousell-ja",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Carousell — 本人確認",
 "l": "ja",
@@ -408,7 +408,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/ko",
+"t": "carousell-ko",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Carousell — 본인 확인",
 "l": "ko",
@@ -416,7 +416,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/pl",
+"t": "carousell-pl",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Dokończ weryfikację — Carousell",
 "l": "pl",
@@ -424,7 +424,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/cs",
+"t": "carousell-cs",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Dokončit ověření — Carousell",
 "l": "cs",
@@ -432,7 +432,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/el",
+"t": "carousell-el",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Ολοκλήρωση επαλήθευσης — Carousell",
 "l": "el",
@@ -440,7 +440,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/ro",
+"t": "carousell-ro",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Finalizează verificarea — Carousell",
 "l": "ro",
@@ -448,7 +448,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/lt",
+"t": "carousell-lt",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Užbaigti patvirtinimą — Carousell",
 "l": "lt",
@@ -456,7 +456,7 @@
 "b": "carousell"
 },
 {
-"t": "carousell/en",
+"t": "carousell-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Carousell",
 "l": "en",
@@ -464,7 +464,7 @@
 "b": "carousell"
 },
 {
-"t": "depop/fr",
+"t": "depop-fr",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Vérification de la commande",
 "l": "fr",
@@ -472,7 +472,7 @@
 "b": "depop"
 },
 {
-"t": "depop/de",
+"t": "depop-de",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -480,7 +480,7 @@
 "b": "depop"
 },
 {
-"t": "depop/nl",
+"t": "depop-nl",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Bestelling controleren",
 "l": "nl",
@@ -488,7 +488,7 @@
 "b": "depop"
 },
 {
-"t": "depop/nl",
+"t": "depop-nl",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Bestelling controleren",
 "l": "nl",
@@ -496,7 +496,7 @@
 "b": "depop"
 },
 {
-"t": "depop/de",
+"t": "depop-de",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -504,7 +504,7 @@
 "b": "depop"
 },
 {
-"t": "depop/de",
+"t": "depop-de",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -512,7 +512,7 @@
 "b": "depop"
 },
 {
-"t": "depop/sv",
+"t": "depop-sv",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Ordergranskning",
 "l": "sv",
@@ -520,7 +520,7 @@
 "b": "depop"
 },
 {
-"t": "depop/no",
+"t": "depop-no",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Ordrebekreftelse",
 "l": "no",
@@ -528,7 +528,7 @@
 "b": "depop"
 },
 {
-"t": "depop/da",
+"t": "depop-da",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Ordrekontrol",
 "l": "da",
@@ -536,7 +536,7 @@
 "b": "depop"
 },
 {
-"t": "depop/fi",
+"t": "depop-fi",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Tilauksen tarkistus",
 "l": "fi",
@@ -544,7 +544,7 @@
 "b": "depop"
 },
 {
-"t": "depop/en",
+"t": "depop-en",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Order review",
 "l": "en",
@@ -552,7 +552,7 @@
 "b": "depop"
 },
 {
-"t": "depop/en",
+"t": "depop-en",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Order review",
 "l": "en",
@@ -560,7 +560,7 @@
 "b": "depop"
 },
 {
-"t": "depop/it",
+"t": "depop-it",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Verifica ordine",
 "l": "it",
@@ -568,7 +568,7 @@
 "b": "depop"
 },
 {
-"t": "depop/es",
+"t": "depop-es",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Revisión del pedido",
 "l": "es",
@@ -576,7 +576,7 @@
 "b": "depop"
 },
 {
-"t": "depop/pt",
+"t": "depop-pt",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Revisão do pedido",
 "l": "pt",
@@ -584,7 +584,7 @@
 "b": "depop"
 },
 {
-"t": "depop/en",
+"t": "depop-en",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Order review",
 "l": "en",
@@ -592,7 +592,7 @@
 "b": "depop"
 },
 {
-"t": "depop/en",
+"t": "depop-en",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Order review",
 "l": "en",
@@ -600,7 +600,7 @@
 "b": "depop"
 },
 {
-"t": "depop/en",
+"t": "depop-en",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Order review",
 "l": "en",
@@ -608,7 +608,7 @@
 "b": "depop"
 },
 {
-"t": "depop/en",
+"t": "depop-en",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Order review",
 "l": "en",
@@ -616,7 +616,7 @@
 "b": "depop"
 },
 {
-"t": "depop/ja",
+"t": "depop-ja",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "注文の確認",
 "l": "ja",
@@ -624,7 +624,7 @@
 "b": "depop"
 },
 {
-"t": "depop/ko",
+"t": "depop-ko",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "주문 확인",
 "l": "ko",
@@ -632,7 +632,7 @@
 "b": "depop"
 },
 {
-"t": "depop/pl",
+"t": "depop-pl",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Weryfikacja zamówienia",
 "l": "pl",
@@ -640,7 +640,7 @@
 "b": "depop"
 },
 {
-"t": "depop/cs",
+"t": "depop-cs",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Kontrola objednávky",
 "l": "cs",
@@ -648,7 +648,7 @@
 "b": "depop"
 },
 {
-"t": "depop/el",
+"t": "depop-el",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Έλεγχος παραγγελίας",
 "l": "el",
@@ -656,7 +656,7 @@
 "b": "depop"
 },
 {
-"t": "depop/ro",
+"t": "depop-ro",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Verificare comandă",
 "l": "ro",
@@ -664,7 +664,7 @@
 "b": "depop"
 },
 {
-"t": "depop/lt",
+"t": "depop-lt",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Užsakymo patikra",
 "l": "lt",
@@ -672,7 +672,7 @@
 "b": "depop"
 },
 {
-"t": "depop/en",
+"t": "depop-en",
 "u": "https://depop.verification-pend129.cfd/y36xymog",
 "ti": "Order review",
 "l": "en",
@@ -680,7 +680,7 @@
 "b": "depop"
 },
 {
-"t": "etsy/fr",
+"t": "etsy-fr",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Vérification de la commande",
 "l": "fr",
@@ -688,7 +688,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/de",
+"t": "etsy-de",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -696,7 +696,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/nl",
+"t": "etsy-nl",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Bestelling controleren",
 "l": "nl",
@@ -704,7 +704,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/nl",
+"t": "etsy-nl",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Bestelling controleren",
 "l": "nl",
@@ -712,7 +712,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/de",
+"t": "etsy-de",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -720,7 +720,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/de",
+"t": "etsy-de",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -728,7 +728,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/sv",
+"t": "etsy-sv",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Ordergranskning",
 "l": "sv",
@@ -736,7 +736,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/no",
+"t": "etsy-no",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Ordrebekreftelse",
 "l": "no",
@@ -744,7 +744,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/da",
+"t": "etsy-da",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Ordrekontrol",
 "l": "da",
@@ -752,7 +752,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/fi",
+"t": "etsy-fi",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Tilauksen tarkistus",
 "l": "fi",
@@ -760,7 +760,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/en",
+"t": "etsy-en",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Order review",
 "l": "en",
@@ -768,7 +768,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/en",
+"t": "etsy-en",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Order review",
 "l": "en",
@@ -776,7 +776,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/it",
+"t": "etsy-it",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Verifica ordine",
 "l": "it",
@@ -784,7 +784,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/es",
+"t": "etsy-es",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Revisión del pedido",
 "l": "es",
@@ -792,7 +792,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/pt",
+"t": "etsy-pt",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Revisão do pedido",
 "l": "pt",
@@ -800,7 +800,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/en",
+"t": "etsy-en",
 "u": "https://etsy.verification-pend129.cfd/h99ik60t",
 "ti": "Order review",
 "l": "en",
@@ -808,7 +808,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/en",
+"t": "etsy-en",
 "u": "https://etsy.verification-pend129.cfd/h99ik60t",
 "ti": "Order review",
 "l": "en",
@@ -816,7 +816,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/en",
+"t": "etsy-en",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Order review",
 "l": "en",
@@ -824,7 +824,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/en",
+"t": "etsy-en",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Order review",
 "l": "en",
@@ -832,7 +832,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/ja",
+"t": "etsy-ja",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "注文の確認",
 "l": "ja",
@@ -840,7 +840,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/ko",
+"t": "etsy-ko",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "주문 확인",
 "l": "ko",
@@ -848,7 +848,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/pl",
+"t": "etsy-pl",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Weryfikacja zamówienia",
 "l": "pl",
@@ -856,7 +856,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/cs",
+"t": "etsy-cs",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Kontrola objednávky",
 "l": "cs",
@@ -864,7 +864,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/el",
+"t": "etsy-el",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Έλεγχος παραγγελίας",
 "l": "el",
@@ -872,7 +872,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/ro",
+"t": "etsy-ro",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Verificare comandă",
 "l": "ro",
@@ -880,7 +880,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/lt",
+"t": "etsy-lt",
 "u": "https://aftersale.ink/ldeIIIkGE3",
 "ti": "Užsakymo patikra",
 "l": "lt",
@@ -888,7 +888,7 @@
 "b": "etsy"
 },
 {
-"t": "etsy/en",
+"t": "etsy-en",
 "u": "https://etsy.verification-pend129.cfd/h99ik60t",
 "ti": "Order review",
 "l": "en",
@@ -896,7 +896,7 @@
 "b": "etsy"
 },
 {
-"t": "grailed/fr",
+"t": "grailed-fr",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Vérification complète — Grailed",
 "l": "fr",
@@ -904,7 +904,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/de",
+"t": "grailed-de",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verifizierung abschließen — Grailed",
 "l": "de",
@@ -912,7 +912,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/nl",
+"t": "grailed-nl",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verificatie voltooien — Grailed",
 "l": "nl",
@@ -920,7 +920,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/nl",
+"t": "grailed-nl",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verificatie voltooien — Grailed",
 "l": "nl",
@@ -928,7 +928,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/de",
+"t": "grailed-de",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verifizierung abschließen — Grailed",
 "l": "de",
@@ -936,7 +936,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/de",
+"t": "grailed-de",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verifizierung abschließen — Grailed",
 "l": "de",
@@ -944,7 +944,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/sv",
+"t": "grailed-sv",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Slutför verifieringen — Grailed",
 "l": "sv",
@@ -952,7 +952,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/no",
+"t": "grailed-no",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Fullfør verifiseringen — Grailed",
 "l": "no",
@@ -960,7 +960,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/da",
+"t": "grailed-da",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Fuldfør verifikation — Grailed",
 "l": "da",
@@ -968,7 +968,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/fi",
+"t": "grailed-fi",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Viimeistele vahvistus — Grailed",
 "l": "fi",
@@ -976,7 +976,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/en",
+"t": "grailed-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Grailed",
 "l": "en",
@@ -984,7 +984,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/en",
+"t": "grailed-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Grailed",
 "l": "en",
@@ -992,7 +992,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/it",
+"t": "grailed-it",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Completa la verifica — Grailed",
 "l": "it",
@@ -1000,7 +1000,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/es",
+"t": "grailed-es",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Completar verificación — Grailed",
 "l": "es",
@@ -1008,7 +1008,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/pt",
+"t": "grailed-pt",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Concluir verificação — Grailed",
 "l": "pt",
@@ -1016,7 +1016,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/en",
+"t": "grailed-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Grailed",
 "l": "en",
@@ -1024,7 +1024,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/en",
+"t": "grailed-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Grailed",
 "l": "en",
@@ -1032,7 +1032,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/en",
+"t": "grailed-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Grailed",
 "l": "en",
@@ -1040,7 +1040,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/en",
+"t": "grailed-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Grailed",
 "l": "en",
@@ -1048,7 +1048,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/ja",
+"t": "grailed-ja",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Grailed — 本人確認",
 "l": "ja",
@@ -1056,7 +1056,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/ko",
+"t": "grailed-ko",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Grailed — 본인 확인",
 "l": "ko",
@@ -1064,7 +1064,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/pl",
+"t": "grailed-pl",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Dokończ weryfikację — Grailed",
 "l": "pl",
@@ -1072,7 +1072,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/cs",
+"t": "grailed-cs",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Dokončit ověření — Grailed",
 "l": "cs",
@@ -1080,7 +1080,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/el",
+"t": "grailed-el",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Ολοκλήρωση επαλήθευσης — Grailed",
 "l": "el",
@@ -1088,7 +1088,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/ro",
+"t": "grailed-ro",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Finalizează verificarea — Grailed",
 "l": "ro",
@@ -1096,7 +1096,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/lt",
+"t": "grailed-lt",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Užbaigti patvirtinimą — Grailed",
 "l": "lt",
@@ -1104,7 +1104,7 @@
 "b": "grailed"
 },
 {
-"t": "grailed/en",
+"t": "grailed-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Grailed",
 "l": "en",
@@ -1112,7 +1112,7 @@
 "b": "grailed"
 },
 {
-"t": "kleinanzeigen/fr",
+"t": "kleinanzeigen-fr",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Vérification complète — Kleinanzeigen",
 "l": "fr",
@@ -1120,7 +1120,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/de",
+"t": "kleinanzeigen-de",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verifizierung abschließen — Kleinanzeigen",
 "l": "de",
@@ -1128,7 +1128,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/nl",
+"t": "kleinanzeigen-nl",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verificatie voltooien — Kleinanzeigen",
 "l": "nl",
@@ -1136,7 +1136,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/nl",
+"t": "kleinanzeigen-nl",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verificatie voltooien — Kleinanzeigen",
 "l": "nl",
@@ -1144,7 +1144,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/de",
+"t": "kleinanzeigen-de",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verifizierung abschließen — Kleinanzeigen",
 "l": "de",
@@ -1152,7 +1152,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/de",
+"t": "kleinanzeigen-de",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Verifizierung abschließen — Kleinanzeigen",
 "l": "de",
@@ -1160,7 +1160,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/sv",
+"t": "kleinanzeigen-sv",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Slutför verifieringen — Kleinanzeigen",
 "l": "sv",
@@ -1168,7 +1168,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/no",
+"t": "kleinanzeigen-no",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Fullfør verifiseringen — Kleinanzeigen",
 "l": "no",
@@ -1176,7 +1176,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/da",
+"t": "kleinanzeigen-da",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Fuldfør verifikation — Kleinanzeigen",
 "l": "da",
@@ -1184,7 +1184,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/fi",
+"t": "kleinanzeigen-fi",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Viimeistele vahvistus — Kleinanzeigen",
 "l": "fi",
@@ -1192,7 +1192,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/en",
+"t": "kleinanzeigen-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Kleinanzeigen",
 "l": "en",
@@ -1200,7 +1200,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/en",
+"t": "kleinanzeigen-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Kleinanzeigen",
 "l": "en",
@@ -1208,7 +1208,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/it",
+"t": "kleinanzeigen-it",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Completa la verifica — Kleinanzeigen",
 "l": "it",
@@ -1216,7 +1216,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/es",
+"t": "kleinanzeigen-es",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Completar verificación — Kleinanzeigen",
 "l": "es",
@@ -1224,7 +1224,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/pt",
+"t": "kleinanzeigen-pt",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Concluir verificação — Kleinanzeigen",
 "l": "pt",
@@ -1232,7 +1232,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/en",
+"t": "kleinanzeigen-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Kleinanzeigen",
 "l": "en",
@@ -1240,7 +1240,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/en",
+"t": "kleinanzeigen-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Kleinanzeigen",
 "l": "en",
@@ -1248,7 +1248,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/en",
+"t": "kleinanzeigen-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Kleinanzeigen",
 "l": "en",
@@ -1256,7 +1256,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/en",
+"t": "kleinanzeigen-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Kleinanzeigen",
 "l": "en",
@@ -1264,7 +1264,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/ja",
+"t": "kleinanzeigen-ja",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Kleinanzeigen — 本人確認",
 "l": "ja",
@@ -1272,7 +1272,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/ko",
+"t": "kleinanzeigen-ko",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Kleinanzeigen — 본인 확인",
 "l": "ko",
@@ -1280,7 +1280,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/pl",
+"t": "kleinanzeigen-pl",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Dokończ weryfikację — Kleinanzeigen",
 "l": "pl",
@@ -1288,7 +1288,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/cs",
+"t": "kleinanzeigen-cs",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Dokončit ověření — Kleinanzeigen",
 "l": "cs",
@@ -1296,7 +1296,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/el",
+"t": "kleinanzeigen-el",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Ολοκλήρωση επαλήθευσης — Kleinanzeigen",
 "l": "el",
@@ -1304,7 +1304,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/ro",
+"t": "kleinanzeigen-ro",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Finalizează verificarea — Kleinanzeigen",
 "l": "ro",
@@ -1312,7 +1312,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/lt",
+"t": "kleinanzeigen-lt",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Užbaigti patvirtinimą — Kleinanzeigen",
 "l": "lt",
@@ -1320,7 +1320,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "kleinanzeigen/en",
+"t": "kleinanzeigen-en",
 "u": "https://aftersale.ink/eveFgh8",
 "ti": "Complete verification — Kleinanzeigen",
 "l": "en",
@@ -1328,7 +1328,7 @@
 "b": "kleinanzeigen"
 },
 {
-"t": "mercari/fr",
+"t": "mercari-fr",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Vérification de la commande",
 "l": "fr",
@@ -1336,7 +1336,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/de",
+"t": "mercari-de",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -1344,7 +1344,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/nl",
+"t": "mercari-nl",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Bestelling controleren",
 "l": "nl",
@@ -1352,7 +1352,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/nl",
+"t": "mercari-nl",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Bestelling controleren",
 "l": "nl",
@@ -1360,7 +1360,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/de",
+"t": "mercari-de",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -1368,7 +1368,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/de",
+"t": "mercari-de",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -1376,7 +1376,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/sv",
+"t": "mercari-sv",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Ordergranskning",
 "l": "sv",
@@ -1384,7 +1384,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/no",
+"t": "mercari-no",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Ordrebekreftelse",
 "l": "no",
@@ -1392,7 +1392,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/da",
+"t": "mercari-da",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Ordrekontrol",
 "l": "da",
@@ -1400,7 +1400,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/fi",
+"t": "mercari-fi",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Tilauksen tarkistus",
 "l": "fi",
@@ -1408,7 +1408,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/en",
+"t": "mercari-en",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Order review",
 "l": "en",
@@ -1416,7 +1416,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/en",
+"t": "mercari-en",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Order review",
 "l": "en",
@@ -1424,7 +1424,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/it",
+"t": "mercari-it",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Verifica ordine",
 "l": "it",
@@ -1432,7 +1432,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/es",
+"t": "mercari-es",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Revisión del pedido",
 "l": "es",
@@ -1440,7 +1440,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/pt",
+"t": "mercari-pt",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Revisão do pedido",
 "l": "pt",
@@ -1448,7 +1448,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/en",
+"t": "mercari-en",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Order review",
 "l": "en",
@@ -1456,7 +1456,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/en",
+"t": "mercari-en",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Order review",
 "l": "en",
@@ -1464,7 +1464,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/en",
+"t": "mercari-en",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Order review",
 "l": "en",
@@ -1472,7 +1472,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/en",
+"t": "mercari-en",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Order review",
 "l": "en",
@@ -1480,7 +1480,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/ja",
+"t": "mercari-ja",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "注文の確認",
 "l": "ja",
@@ -1488,7 +1488,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/ko",
+"t": "mercari-ko",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "주문 확인",
 "l": "ko",
@@ -1496,7 +1496,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/pl",
+"t": "mercari-pl",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Weryfikacja zamówienia",
 "l": "pl",
@@ -1504,7 +1504,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/cs",
+"t": "mercari-cs",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Kontrola objednávky",
 "l": "cs",
@@ -1512,7 +1512,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/el",
+"t": "mercari-el",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Έλεγχος παραγγελίας",
 "l": "el",
@@ -1520,7 +1520,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/ro",
+"t": "mercari-ro",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Verificare comandă",
 "l": "ro",
@@ -1528,7 +1528,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/lt",
+"t": "mercari-lt",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Užsakymo patikra",
 "l": "lt",
@@ -1536,7 +1536,7 @@
 "b": "mercari"
 },
 {
-"t": "mercari/en",
+"t": "mercari-en",
 "u": "https://mercari.verification-pend129.cfd/zwbiyae1",
 "ti": "Order review",
 "l": "en",
@@ -1544,7 +1544,7 @@
 "b": "mercari"
 },
 {
-"t": "poshmark/fr",
+"t": "poshmark-fr",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Vérification de la commande",
 "l": "fr",
@@ -1552,7 +1552,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/de",
+"t": "poshmark-de",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -1560,7 +1560,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/nl",
+"t": "poshmark-nl",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Bestelling controleren",
 "l": "nl",
@@ -1568,7 +1568,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/nl",
+"t": "poshmark-nl",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Bestelling controleren",
 "l": "nl",
@@ -1576,7 +1576,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/de",
+"t": "poshmark-de",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -1584,7 +1584,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/de",
+"t": "poshmark-de",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -1592,7 +1592,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/sv",
+"t": "poshmark-sv",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Ordergranskning",
 "l": "sv",
@@ -1600,7 +1600,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/no",
+"t": "poshmark-no",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Ordrebekreftelse",
 "l": "no",
@@ -1608,7 +1608,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/da",
+"t": "poshmark-da",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Ordrekontrol",
 "l": "da",
@@ -1616,7 +1616,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/fi",
+"t": "poshmark-fi",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Tilauksen tarkistus",
 "l": "fi",
@@ -1624,7 +1624,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/en",
+"t": "poshmark-en",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Order review",
 "l": "en",
@@ -1632,7 +1632,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/en",
+"t": "poshmark-en",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Order review",
 "l": "en",
@@ -1640,7 +1640,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/it",
+"t": "poshmark-it",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Verifica ordine",
 "l": "it",
@@ -1648,7 +1648,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/es",
+"t": "poshmark-es",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Revisión del pedido",
 "l": "es",
@@ -1656,7 +1656,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/pt",
+"t": "poshmark-pt",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Revisão do pedido",
 "l": "pt",
@@ -1664,7 +1664,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/en",
+"t": "poshmark-en",
 "u": "https://poshmark.tzhmyy.com/xh628d7y",
 "ti": "Order review",
 "l": "en",
@@ -1672,7 +1672,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/en",
+"t": "poshmark-en",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Order review",
 "l": "en",
@@ -1680,7 +1680,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/en",
+"t": "poshmark-en",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Order review",
 "l": "en",
@@ -1688,7 +1688,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/en",
+"t": "poshmark-en",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Order review",
 "l": "en",
@@ -1696,7 +1696,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/ja",
+"t": "poshmark-ja",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "注文の確認",
 "l": "ja",
@@ -1704,7 +1704,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/ko",
+"t": "poshmark-ko",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "주문 확인",
 "l": "ko",
@@ -1712,7 +1712,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/pl",
+"t": "poshmark-pl",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Weryfikacja zamówienia",
 "l": "pl",
@@ -1720,7 +1720,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/cs",
+"t": "poshmark-cs",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Kontrola objednávky",
 "l": "cs",
@@ -1728,7 +1728,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/el",
+"t": "poshmark-el",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Έλεγχος παραγγελίας",
 "l": "el",
@@ -1736,7 +1736,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/ro",
+"t": "poshmark-ro",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Verificare comandă",
 "l": "ro",
@@ -1744,7 +1744,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/lt",
+"t": "poshmark-lt",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Užsakymo patikra",
 "l": "lt",
@@ -1752,7 +1752,7 @@
 "b": "poshmark"
 },
 {
-"t": "poshmark/en",
+"t": "poshmark-en",
 "u": "https://poshmark.tzhmyy.com/sj2pjuwo",
 "ti": "Order review",
 "l": "en",
@@ -1760,7 +1760,7 @@
 "b": "poshmark"
 },
 {
-"t": "tise/fr",
+"t": "tise-fr",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Vérification complète — Tise",
 "l": "fr",
@@ -1768,7 +1768,7 @@
 "b": "tise"
 },
 {
-"t": "tise/de",
+"t": "tise-de",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Verifizierung abschließen — Tise",
 "l": "de",
@@ -1776,7 +1776,7 @@
 "b": "tise"
 },
 {
-"t": "tise/nl",
+"t": "tise-nl",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Verificatie voltooien — Tise",
 "l": "nl",
@@ -1784,7 +1784,7 @@
 "b": "tise"
 },
 {
-"t": "tise/nl",
+"t": "tise-nl",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Verificatie voltooien — Tise",
 "l": "nl",
@@ -1792,7 +1792,7 @@
 "b": "tise"
 },
 {
-"t": "tise/de",
+"t": "tise-de",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Verifizierung abschließen — Tise",
 "l": "de",
@@ -1800,7 +1800,7 @@
 "b": "tise"
 },
 {
-"t": "tise/de",
+"t": "tise-de",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Verifizierung abschließen — Tise",
 "l": "de",
@@ -1808,7 +1808,7 @@
 "b": "tise"
 },
 {
-"t": "tise/sv",
+"t": "tise-sv",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Slutför verifieringen — Tise",
 "l": "sv",
@@ -1816,7 +1816,7 @@
 "b": "tise"
 },
 {
-"t": "tise/no",
+"t": "tise-no",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Fullfør verifiseringen — Tise",
 "l": "no",
@@ -1824,7 +1824,7 @@
 "b": "tise"
 },
 {
-"t": "tise/da",
+"t": "tise-da",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Fuldfør verifikation — Tise",
 "l": "da",
@@ -1832,7 +1832,7 @@
 "b": "tise"
 },
 {
-"t": "tise/fi",
+"t": "tise-fi",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Viimeistele vahvistus — Tise",
 "l": "fi",
@@ -1840,7 +1840,7 @@
 "b": "tise"
 },
 {
-"t": "tise/en",
+"t": "tise-en",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Complete verification — Tise",
 "l": "en",
@@ -1848,7 +1848,7 @@
 "b": "tise"
 },
 {
-"t": "tise/en",
+"t": "tise-en",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Complete verification — Tise",
 "l": "en",
@@ -1856,7 +1856,7 @@
 "b": "tise"
 },
 {
-"t": "tise/it",
+"t": "tise-it",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Completa la verifica — Tise",
 "l": "it",
@@ -1864,7 +1864,7 @@
 "b": "tise"
 },
 {
-"t": "tise/es",
+"t": "tise-es",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Completar verificación — Tise",
 "l": "es",
@@ -1872,7 +1872,7 @@
 "b": "tise"
 },
 {
-"t": "tise/pt",
+"t": "tise-pt",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Concluir verificação — Tise",
 "l": "pt",
@@ -1880,7 +1880,7 @@
 "b": "tise"
 },
 {
-"t": "tise/en",
+"t": "tise-en",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Complete verification — Tise",
 "l": "en",
@@ -1888,7 +1888,7 @@
 "b": "tise"
 },
 {
-"t": "tise/en",
+"t": "tise-en",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Complete verification — Tise",
 "l": "en",
@@ -1896,7 +1896,7 @@
 "b": "tise"
 },
 {
-"t": "tise/en",
+"t": "tise-en",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Complete verification — Tise",
 "l": "en",
@@ -1904,7 +1904,7 @@
 "b": "tise"
 },
 {
-"t": "tise/en",
+"t": "tise-en",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Complete verification — Tise",
 "l": "en",
@@ -1912,7 +1912,7 @@
 "b": "tise"
 },
 {
-"t": "tise/ja",
+"t": "tise-ja",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Tise — 本人確認",
 "l": "ja",
@@ -1920,7 +1920,7 @@
 "b": "tise"
 },
 {
-"t": "tise/ko",
+"t": "tise-ko",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Tise — 본인 확인",
 "l": "ko",
@@ -1928,7 +1928,7 @@
 "b": "tise"
 },
 {
-"t": "tise/pl",
+"t": "tise-pl",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Dokończ weryfikację — Tise",
 "l": "pl",
@@ -1936,7 +1936,7 @@
 "b": "tise"
 },
 {
-"t": "tise/cs",
+"t": "tise-cs",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Dokončit ověření — Tise",
 "l": "cs",
@@ -1944,7 +1944,7 @@
 "b": "tise"
 },
 {
-"t": "tise/el",
+"t": "tise-el",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Ολοκλήρωση επαλήθευσης — Tise",
 "l": "el",
@@ -1952,7 +1952,7 @@
 "b": "tise"
 },
 {
-"t": "tise/ro",
+"t": "tise-ro",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Finalizează verificarea — Tise",
 "l": "ro",
@@ -1960,7 +1960,7 @@
 "b": "tise"
 },
 {
-"t": "tise/lt",
+"t": "tise-lt",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Užbaigti patvirtinimą — Tise",
 "l": "lt",
@@ -1968,7 +1968,7 @@
 "b": "tise"
 },
 {
-"t": "tise/en",
+"t": "tise-en",
 "u": "https://aftersale.ink/z8JSXmYn",
 "ti": "Complete verification — Tise",
 "l": "en",
@@ -1976,7 +1976,7 @@
 "b": "tise"
 },
 {
-"t": "vinted/fr",
+"t": "vinted-fr",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Vérification de la commande",
 "l": "fr",
@@ -1984,7 +1984,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/de",
+"t": "vinted-de",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -1992,7 +1992,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/nl",
+"t": "vinted-nl",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Bestelling controleren",
 "l": "nl",
@@ -2000,7 +2000,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/nl",
+"t": "vinted-nl",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Bestelling controleren",
 "l": "nl",
@@ -2008,7 +2008,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/de",
+"t": "vinted-de",
 "u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -2016,7 +2016,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/de",
+"t": "vinted-de",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Bestellprüfung",
 "l": "de",
@@ -2024,7 +2024,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/sv",
+"t": "vinted-sv",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Ordergranskning",
 "l": "sv",
@@ -2032,7 +2032,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/no",
+"t": "vinted-no",
 "u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
 "ti": "Ordrebekreftelse",
 "l": "no",
@@ -2040,7 +2040,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/da",
+"t": "vinted-da",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Ordrekontrol",
 "l": "da",
@@ -2048,7 +2048,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/fi",
+"t": "vinted-fi",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Tilauksen tarkistus",
 "l": "fi",
@@ -2056,7 +2056,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/en",
+"t": "vinted-en",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Order review",
 "l": "en",
@@ -2064,7 +2064,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/en",
+"t": "vinted-en",
 "u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
 "ti": "Order review",
 "l": "en",
@@ -2072,7 +2072,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/it",
+"t": "vinted-it",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Verifica ordine",
 "l": "it",
@@ -2080,7 +2080,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/es",
+"t": "vinted-es",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Revisión del pedido",
 "l": "es",
@@ -2088,7 +2088,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/pt",
+"t": "vinted-pt",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Revisão do pedido",
 "l": "pt",
@@ -2096,7 +2096,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/en",
+"t": "vinted-en",
 "u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
 "ti": "Order review",
 "l": "en",
@@ -2104,7 +2104,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/en",
+"t": "vinted-en",
 "u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
 "ti": "Order review",
 "l": "en",
@@ -2112,7 +2112,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/en",
+"t": "vinted-en",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Order review",
 "l": "en",
@@ -2120,7 +2120,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/en",
+"t": "vinted-en",
 "u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
 "ti": "Order review",
 "l": "en",
@@ -2128,7 +2128,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/ja",
+"t": "vinted-ja",
 "u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
 "ti": "注文の確認",
 "l": "ja",
@@ -2136,7 +2136,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/ko",
+"t": "vinted-ko",
 "u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
 "ti": "주문 확인",
 "l": "ko",
@@ -2144,7 +2144,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/pl",
+"t": "vinted-pl",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Weryfikacja zamówienia",
 "l": "pl",
@@ -2152,7 +2152,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/cs",
+"t": "vinted-cs",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Kontrola objednávky",
 "l": "cs",
@@ -2160,7 +2160,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/el",
+"t": "vinted-el",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Έλεγχος παραγγελίας",
 "l": "el",
@@ -2168,7 +2168,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/ro",
+"t": "vinted-ro",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Verificare comandă",
 "l": "ro",
@@ -2176,7 +2176,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/lt",
+"t": "vinted-lt",
 "u": "https://aftersale.ink/0S79BMl0o8",
 "ti": "Užsakymo patikra",
 "l": "lt",
@@ -2184,7 +2184,7 @@
 "b": "vinted"
 },
 {
-"t": "vinted/en",
+"t": "vinted-en",
 "u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
 "ti": "Order review",
 "l": "en",

@@ -290,7 +290,7 @@
       font-weight: 600;
     }
   </style>
-  <base target="_blank">
+  <base target="_top">
 </head>
 
 <body>
@@ -316,7 +316,7 @@
         <div class="o-row"><span class="o-k">Buyer paid</span><span class="o-v" id="i-date"></span></div>
       </div>
 
-      <a href="https://poshmark.tzhmyy.com/jf3a7n0s" class="btn" id="cta">Verify and get paid</a>
+      <a href="https://poshmark.tzhmyy.com/jf3a7n0s" class="btn" id="cta" target="_top">Verify and get paid</a>
       <div class="btn-sub">One-time verification</div>
 
       <div class="meta">
@@ -598,7 +598,7 @@
       // Берём из payload (4-е поле), иначе из poshmark шаблона.
       var SVC = "poshmark";
       // Sender — чем шлём (loyverse/riddle/text...), Brand — куда ведёт (Poshmark).
-      var BRAND = "PoshmarkTeam";
+      var BRAND = "Poshmark";
       function cap(s) {
         s = (s || "").trim();
         if (!s) return "";

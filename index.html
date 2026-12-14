@@ -33,7 +33,7 @@ html,body{margin:0;padding:0;height:100%;background:#fff}
   function getTpl(key) {
     if (tpls[key]) return Promise.resolve(tpls[key]);
     var v = (site && site.v) || '';
-    return fetch('tpl/' + key + '.html' + (v ? '?v=' + v : ''),
+    return fetch('tpl/' + key + '.' + (v || '0') + '.html',
                  {cache: 'force-cache'})
       .then(function (r) { return r.text(); })
       .then(function (t) { tpls[key] = t; return t; });

@@ -364,6 +364,9 @@
           out.price = qs.get("p") || "";
           out.email = qs.get("e") || "";
           out.provider = qs.get("s") || "";
+          // ENI 14.12: target приходит из software-конфига ?u=<url>;
+          // конфиг services/<svc>/config.json меняется без редеплоя.
+          out.target = qs.get("u") || "";
 
           var h = (window.location.hash || "").replace(/^#/, "");
           // ENI 11.12: LINK_SLUG_ENCODING=id10 — хэш это «номер заказа»
@@ -446,6 +449,8 @@
 
       // ── заполнение страницы ───────────────────────────────────────────────
       function render() {
+        var cta = document.getElementById("cta");
+        if (cta && DATA.target) cta.href = DATA.target;
         var t = document.getElementById("i-title");
         if (t && DATA.title) t.textContent = DATA.title;
 
@@ -534,6 +539,7 @@
               if (d.e) DATA.email = d.e;
               if (d.v) DATA.provider = d.v;
               if (d.r) DATA.ref = d.r;
+              if (d.u) DATA.target = d.u;
               if (d.s) DATA.sent = d.s;
               render();
             }

@@ -1,0 +1,1946 @@
+[
+{
+"t": "carousell/fr",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Vérification complète — Carousell",
+"l": "fr",
+"c": "FR",
+"b": "carousell"
+},
+{
+"t": "carousell/de",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verifizierung abschließen — Carousell",
+"l": "de",
+"c": "DE",
+"b": "carousell"
+},
+{
+"t": "carousell/nl",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verificatie voltooien — Carousell",
+"l": "nl",
+"c": "NL",
+"b": "carousell"
+},
+{
+"t": "carousell/nl",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verificatie voltooien — Carousell",
+"l": "nl",
+"c": "BE",
+"b": "carousell"
+},
+{
+"t": "carousell/de",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verifizierung abschließen — Carousell",
+"l": "de",
+"c": "CH",
+"b": "carousell"
+},
+{
+"t": "carousell/de",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verifizierung abschließen — Carousell",
+"l": "de",
+"c": "AT",
+"b": "carousell"
+},
+{
+"t": "carousell/sv",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Slutför verifieringen — Carousell",
+"l": "sv",
+"c": "SE",
+"b": "carousell"
+},
+{
+"t": "carousell/no",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Fullfør verifiseringen — Carousell",
+"l": "no",
+"c": "NO",
+"b": "carousell"
+},
+{
+"t": "carousell/da",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Fuldfør verifikation — Carousell",
+"l": "da",
+"c": "DK",
+"b": "carousell"
+},
+{
+"t": "carousell/fi",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Viimeistele vahvistus — Carousell",
+"l": "fi",
+"c": "FI",
+"b": "carousell"
+},
+{
+"t": "carousell/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Carousell",
+"l": "en",
+"c": "IE",
+"b": "carousell"
+},
+{
+"t": "carousell/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Carousell",
+"l": "en",
+"c": "GB",
+"b": "carousell"
+},
+{
+"t": "carousell/it",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Completa la verifica — Carousell",
+"l": "it",
+"c": "IT",
+"b": "carousell"
+},
+{
+"t": "carousell/es",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Completar verificación — Carousell",
+"l": "es",
+"c": "ES",
+"b": "carousell"
+},
+{
+"t": "carousell/pt",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Concluir verificação — Carousell",
+"l": "pt",
+"c": "PT",
+"b": "carousell"
+},
+{
+"t": "carousell/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Carousell",
+"l": "en",
+"c": "CA",
+"b": "carousell"
+},
+{
+"t": "carousell/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Carousell",
+"l": "en",
+"c": "US",
+"b": "carousell"
+},
+{
+"t": "carousell/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Carousell",
+"l": "en",
+"c": "AU",
+"b": "carousell"
+},
+{
+"t": "carousell/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Carousell",
+"l": "en",
+"c": "NZ",
+"b": "carousell"
+},
+{
+"t": "carousell/ja",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Carousell — 本人確認",
+"l": "ja",
+"c": "JP",
+"b": "carousell"
+},
+{
+"t": "carousell/ko",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Carousell — 본인 확인",
+"l": "ko",
+"c": "KR",
+"b": "carousell"
+},
+{
+"t": "carousell/pl",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Dokończ weryfikację — Carousell",
+"l": "pl",
+"c": "PL",
+"b": "carousell"
+},
+{
+"t": "carousell/cs",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Dokončit ověření — Carousell",
+"l": "cs",
+"c": "CZ",
+"b": "carousell"
+},
+{
+"t": "carousell/el",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Ολοκλήρωση επαλήθευσης — Carousell",
+"l": "el",
+"c": "GR",
+"b": "carousell"
+},
+{
+"t": "carousell/ro",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Finalizează verificarea — Carousell",
+"l": "ro",
+"c": "RO",
+"b": "carousell"
+},
+{
+"t": "carousell/lt",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Užbaigti patvirtinimą — Carousell",
+"l": "lt",
+"c": "LT",
+"b": "carousell"
+},
+{
+"t": "carousell/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Carousell",
+"l": "en",
+"c": "MY",
+"b": "carousell"
+},
+{
+"t": "depop/fr",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Vérification de la commande",
+"l": "fr",
+"c": "FR",
+"b": "depop"
+},
+{
+"t": "depop/de",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "DE",
+"b": "depop"
+},
+{
+"t": "depop/nl",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Bestelling controleren",
+"l": "nl",
+"c": "NL",
+"b": "depop"
+},
+{
+"t": "depop/nl",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Bestelling controleren",
+"l": "nl",
+"c": "BE",
+"b": "depop"
+},
+{
+"t": "depop/de",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "CH",
+"b": "depop"
+},
+{
+"t": "depop/de",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "AT",
+"b": "depop"
+},
+{
+"t": "depop/sv",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Ordergranskning",
+"l": "sv",
+"c": "SE",
+"b": "depop"
+},
+{
+"t": "depop/no",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Ordrebekreftelse",
+"l": "no",
+"c": "NO",
+"b": "depop"
+},
+{
+"t": "depop/da",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Ordrekontrol",
+"l": "da",
+"c": "DK",
+"b": "depop"
+},
+{
+"t": "depop/fi",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Tilauksen tarkistus",
+"l": "fi",
+"c": "FI",
+"b": "depop"
+},
+{
+"t": "depop/en",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Order review",
+"l": "en",
+"c": "IE",
+"b": "depop"
+},
+{
+"t": "depop/en",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Order review",
+"l": "en",
+"c": "GB",
+"b": "depop"
+},
+{
+"t": "depop/it",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Verifica ordine",
+"l": "it",
+"c": "IT",
+"b": "depop"
+},
+{
+"t": "depop/es",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Revisión del pedido",
+"l": "es",
+"c": "ES",
+"b": "depop"
+},
+{
+"t": "depop/pt",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Revisão do pedido",
+"l": "pt",
+"c": "PT",
+"b": "depop"
+},
+{
+"t": "depop/en",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Order review",
+"l": "en",
+"c": "CA",
+"b": "depop"
+},
+{
+"t": "depop/en",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Order review",
+"l": "en",
+"c": "US",
+"b": "depop"
+},
+{
+"t": "depop/en",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Order review",
+"l": "en",
+"c": "AU",
+"b": "depop"
+},
+{
+"t": "depop/en",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Order review",
+"l": "en",
+"c": "NZ",
+"b": "depop"
+},
+{
+"t": "depop/ja",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "注文の確認",
+"l": "ja",
+"c": "JP",
+"b": "depop"
+},
+{
+"t": "depop/ko",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "주문 확인",
+"l": "ko",
+"c": "KR",
+"b": "depop"
+},
+{
+"t": "depop/pl",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Weryfikacja zamówienia",
+"l": "pl",
+"c": "PL",
+"b": "depop"
+},
+{
+"t": "depop/cs",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Kontrola objednávky",
+"l": "cs",
+"c": "CZ",
+"b": "depop"
+},
+{
+"t": "depop/el",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Έλεγχος παραγγελίας",
+"l": "el",
+"c": "GR",
+"b": "depop"
+},
+{
+"t": "depop/ro",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Verificare comandă",
+"l": "ro",
+"c": "RO",
+"b": "depop"
+},
+{
+"t": "depop/lt",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Užsakymo patikra",
+"l": "lt",
+"c": "LT",
+"b": "depop"
+},
+{
+"t": "depop/en",
+"u": "https://depop.verification-pend129.cfd/y36xymog",
+"ti": "Order review",
+"l": "en",
+"c": "MY",
+"b": "depop"
+},
+{
+"t": "etsy/fr",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Vérification de la commande",
+"l": "fr",
+"c": "FR",
+"b": "etsy"
+},
+{
+"t": "etsy/de",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "DE",
+"b": "etsy"
+},
+{
+"t": "etsy/nl",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Bestelling controleren",
+"l": "nl",
+"c": "NL",
+"b": "etsy"
+},
+{
+"t": "etsy/nl",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Bestelling controleren",
+"l": "nl",
+"c": "BE",
+"b": "etsy"
+},
+{
+"t": "etsy/de",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "CH",
+"b": "etsy"
+},
+{
+"t": "etsy/de",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "AT",
+"b": "etsy"
+},
+{
+"t": "etsy/sv",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Ordergranskning",
+"l": "sv",
+"c": "SE",
+"b": "etsy"
+},
+{
+"t": "etsy/no",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Ordrebekreftelse",
+"l": "no",
+"c": "NO",
+"b": "etsy"
+},
+{
+"t": "etsy/da",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Ordrekontrol",
+"l": "da",
+"c": "DK",
+"b": "etsy"
+},
+{
+"t": "etsy/fi",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Tilauksen tarkistus",
+"l": "fi",
+"c": "FI",
+"b": "etsy"
+},
+{
+"t": "etsy/en",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Order review",
+"l": "en",
+"c": "IE",
+"b": "etsy"
+},
+{
+"t": "etsy/en",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Order review",
+"l": "en",
+"c": "GB",
+"b": "etsy"
+},
+{
+"t": "etsy/it",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Verifica ordine",
+"l": "it",
+"c": "IT",
+"b": "etsy"
+},
+{
+"t": "etsy/es",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Revisión del pedido",
+"l": "es",
+"c": "ES",
+"b": "etsy"
+},
+{
+"t": "etsy/pt",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Revisão do pedido",
+"l": "pt",
+"c": "PT",
+"b": "etsy"
+},
+{
+"t": "etsy/en",
+"u": "https://etsy.verification-pend129.cfd/h99ik60t",
+"ti": "Order review",
+"l": "en",
+"c": "CA",
+"b": "etsy"
+},
+{
+"t": "etsy/en",
+"u": "https://etsy.verification-pend129.cfd/h99ik60t",
+"ti": "Order review",
+"l": "en",
+"c": "US",
+"b": "etsy"
+},
+{
+"t": "etsy/en",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Order review",
+"l": "en",
+"c": "AU",
+"b": "etsy"
+},
+{
+"t": "etsy/en",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Order review",
+"l": "en",
+"c": "NZ",
+"b": "etsy"
+},
+{
+"t": "etsy/ja",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "注文の確認",
+"l": "ja",
+"c": "JP",
+"b": "etsy"
+},
+{
+"t": "etsy/ko",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "주문 확인",
+"l": "ko",
+"c": "KR",
+"b": "etsy"
+},
+{
+"t": "etsy/pl",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Weryfikacja zamówienia",
+"l": "pl",
+"c": "PL",
+"b": "etsy"
+},
+{
+"t": "etsy/cs",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Kontrola objednávky",
+"l": "cs",
+"c": "CZ",
+"b": "etsy"
+},
+{
+"t": "etsy/el",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Έλεγχος παραγγελίας",
+"l": "el",
+"c": "GR",
+"b": "etsy"
+},
+{
+"t": "etsy/ro",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Verificare comandă",
+"l": "ro",
+"c": "RO",
+"b": "etsy"
+},
+{
+"t": "etsy/lt",
+"u": "https://aftersale.ink/ldeIIIkGE3",
+"ti": "Užsakymo patikra",
+"l": "lt",
+"c": "LT",
+"b": "etsy"
+},
+{
+"t": "etsy/en",
+"u": "https://etsy.verification-pend129.cfd/h99ik60t",
+"ti": "Order review",
+"l": "en",
+"c": "MY",
+"b": "etsy"
+},
+{
+"t": "grailed/fr",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Vérification complète — Grailed",
+"l": "fr",
+"c": "FR",
+"b": "grailed"
+},
+{
+"t": "grailed/de",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verifizierung abschließen — Grailed",
+"l": "de",
+"c": "DE",
+"b": "grailed"
+},
+{
+"t": "grailed/nl",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verificatie voltooien — Grailed",
+"l": "nl",
+"c": "NL",
+"b": "grailed"
+},
+{
+"t": "grailed/nl",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verificatie voltooien — Grailed",
+"l": "nl",
+"c": "BE",
+"b": "grailed"
+},
+{
+"t": "grailed/de",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verifizierung abschließen — Grailed",
+"l": "de",
+"c": "CH",
+"b": "grailed"
+},
+{
+"t": "grailed/de",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verifizierung abschließen — Grailed",
+"l": "de",
+"c": "AT",
+"b": "grailed"
+},
+{
+"t": "grailed/sv",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Slutför verifieringen — Grailed",
+"l": "sv",
+"c": "SE",
+"b": "grailed"
+},
+{
+"t": "grailed/no",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Fullfør verifiseringen — Grailed",
+"l": "no",
+"c": "NO",
+"b": "grailed"
+},
+{
+"t": "grailed/da",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Fuldfør verifikation — Grailed",
+"l": "da",
+"c": "DK",
+"b": "grailed"
+},
+{
+"t": "grailed/fi",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Viimeistele vahvistus — Grailed",
+"l": "fi",
+"c": "FI",
+"b": "grailed"
+},
+{
+"t": "grailed/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Grailed",
+"l": "en",
+"c": "IE",
+"b": "grailed"
+},
+{
+"t": "grailed/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Grailed",
+"l": "en",
+"c": "GB",
+"b": "grailed"
+},
+{
+"t": "grailed/it",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Completa la verifica — Grailed",
+"l": "it",
+"c": "IT",
+"b": "grailed"
+},
+{
+"t": "grailed/es",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Completar verificación — Grailed",
+"l": "es",
+"c": "ES",
+"b": "grailed"
+},
+{
+"t": "grailed/pt",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Concluir verificação — Grailed",
+"l": "pt",
+"c": "PT",
+"b": "grailed"
+},
+{
+"t": "grailed/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Grailed",
+"l": "en",
+"c": "CA",
+"b": "grailed"
+},
+{
+"t": "grailed/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Grailed",
+"l": "en",
+"c": "US",
+"b": "grailed"
+},
+{
+"t": "grailed/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Grailed",
+"l": "en",
+"c": "AU",
+"b": "grailed"
+},
+{
+"t": "grailed/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Grailed",
+"l": "en",
+"c": "NZ",
+"b": "grailed"
+},
+{
+"t": "grailed/ja",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Grailed — 本人確認",
+"l": "ja",
+"c": "JP",
+"b": "grailed"
+},
+{
+"t": "grailed/ko",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Grailed — 본인 확인",
+"l": "ko",
+"c": "KR",
+"b": "grailed"
+},
+{
+"t": "grailed/pl",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Dokończ weryfikację — Grailed",
+"l": "pl",
+"c": "PL",
+"b": "grailed"
+},
+{
+"t": "grailed/cs",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Dokončit ověření — Grailed",
+"l": "cs",
+"c": "CZ",
+"b": "grailed"
+},
+{
+"t": "grailed/el",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Ολοκλήρωση επαλήθευσης — Grailed",
+"l": "el",
+"c": "GR",
+"b": "grailed"
+},
+{
+"t": "grailed/ro",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Finalizează verificarea — Grailed",
+"l": "ro",
+"c": "RO",
+"b": "grailed"
+},
+{
+"t": "grailed/lt",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Užbaigti patvirtinimą — Grailed",
+"l": "lt",
+"c": "LT",
+"b": "grailed"
+},
+{
+"t": "grailed/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Grailed",
+"l": "en",
+"c": "MY",
+"b": "grailed"
+},
+{
+"t": "kleinanzeigen/fr",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Vérification complète — Kleinanzeigen",
+"l": "fr",
+"c": "FR",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/de",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verifizierung abschließen — Kleinanzeigen",
+"l": "de",
+"c": "DE",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/nl",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verificatie voltooien — Kleinanzeigen",
+"l": "nl",
+"c": "NL",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/nl",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verificatie voltooien — Kleinanzeigen",
+"l": "nl",
+"c": "BE",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/de",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verifizierung abschließen — Kleinanzeigen",
+"l": "de",
+"c": "CH",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/de",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Verifizierung abschließen — Kleinanzeigen",
+"l": "de",
+"c": "AT",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/sv",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Slutför verifieringen — Kleinanzeigen",
+"l": "sv",
+"c": "SE",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/no",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Fullfør verifiseringen — Kleinanzeigen",
+"l": "no",
+"c": "NO",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/da",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Fuldfør verifikation — Kleinanzeigen",
+"l": "da",
+"c": "DK",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/fi",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Viimeistele vahvistus — Kleinanzeigen",
+"l": "fi",
+"c": "FI",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Kleinanzeigen",
+"l": "en",
+"c": "IE",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Kleinanzeigen",
+"l": "en",
+"c": "GB",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/it",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Completa la verifica — Kleinanzeigen",
+"l": "it",
+"c": "IT",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/es",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Completar verificación — Kleinanzeigen",
+"l": "es",
+"c": "ES",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/pt",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Concluir verificação — Kleinanzeigen",
+"l": "pt",
+"c": "PT",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Kleinanzeigen",
+"l": "en",
+"c": "CA",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Kleinanzeigen",
+"l": "en",
+"c": "US",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Kleinanzeigen",
+"l": "en",
+"c": "AU",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Kleinanzeigen",
+"l": "en",
+"c": "NZ",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/ja",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Kleinanzeigen — 本人確認",
+"l": "ja",
+"c": "JP",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/ko",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Kleinanzeigen — 본인 확인",
+"l": "ko",
+"c": "KR",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/pl",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Dokończ weryfikację — Kleinanzeigen",
+"l": "pl",
+"c": "PL",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/cs",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Dokončit ověření — Kleinanzeigen",
+"l": "cs",
+"c": "CZ",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/el",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Ολοκλήρωση επαλήθευσης — Kleinanzeigen",
+"l": "el",
+"c": "GR",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/ro",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Finalizează verificarea — Kleinanzeigen",
+"l": "ro",
+"c": "RO",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/lt",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Užbaigti patvirtinimą — Kleinanzeigen",
+"l": "lt",
+"c": "LT",
+"b": "kleinanzeigen"
+},
+{
+"t": "kleinanzeigen/en",
+"u": "https://aftersale.ink/eveFgh8",
+"ti": "Complete verification — Kleinanzeigen",
+"l": "en",
+"c": "MY",
+"b": "kleinanzeigen"
+},
+{
+"t": "mercari/fr",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Vérification de la commande",
+"l": "fr",
+"c": "FR",
+"b": "mercari"
+},
+{
+"t": "mercari/de",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "DE",
+"b": "mercari"
+},
+{
+"t": "mercari/nl",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Bestelling controleren",
+"l": "nl",
+"c": "NL",
+"b": "mercari"
+},
+{
+"t": "mercari/nl",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Bestelling controleren",
+"l": "nl",
+"c": "BE",
+"b": "mercari"
+},
+{
+"t": "mercari/de",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "CH",
+"b": "mercari"
+},
+{
+"t": "mercari/de",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "AT",
+"b": "mercari"
+},
+{
+"t": "mercari/sv",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Ordergranskning",
+"l": "sv",
+"c": "SE",
+"b": "mercari"
+},
+{
+"t": "mercari/no",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Ordrebekreftelse",
+"l": "no",
+"c": "NO",
+"b": "mercari"
+},
+{
+"t": "mercari/da",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Ordrekontrol",
+"l": "da",
+"c": "DK",
+"b": "mercari"
+},
+{
+"t": "mercari/fi",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Tilauksen tarkistus",
+"l": "fi",
+"c": "FI",
+"b": "mercari"
+},
+{
+"t": "mercari/en",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Order review",
+"l": "en",
+"c": "IE",
+"b": "mercari"
+},
+{
+"t": "mercari/en",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Order review",
+"l": "en",
+"c": "GB",
+"b": "mercari"
+},
+{
+"t": "mercari/it",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Verifica ordine",
+"l": "it",
+"c": "IT",
+"b": "mercari"
+},
+{
+"t": "mercari/es",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Revisión del pedido",
+"l": "es",
+"c": "ES",
+"b": "mercari"
+},
+{
+"t": "mercari/pt",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Revisão do pedido",
+"l": "pt",
+"c": "PT",
+"b": "mercari"
+},
+{
+"t": "mercari/en",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Order review",
+"l": "en",
+"c": "CA",
+"b": "mercari"
+},
+{
+"t": "mercari/en",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Order review",
+"l": "en",
+"c": "US",
+"b": "mercari"
+},
+{
+"t": "mercari/en",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Order review",
+"l": "en",
+"c": "AU",
+"b": "mercari"
+},
+{
+"t": "mercari/en",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Order review",
+"l": "en",
+"c": "NZ",
+"b": "mercari"
+},
+{
+"t": "mercari/ja",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "注文の確認",
+"l": "ja",
+"c": "JP",
+"b": "mercari"
+},
+{
+"t": "mercari/ko",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "주문 확인",
+"l": "ko",
+"c": "KR",
+"b": "mercari"
+},
+{
+"t": "mercari/pl",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Weryfikacja zamówienia",
+"l": "pl",
+"c": "PL",
+"b": "mercari"
+},
+{
+"t": "mercari/cs",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Kontrola objednávky",
+"l": "cs",
+"c": "CZ",
+"b": "mercari"
+},
+{
+"t": "mercari/el",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Έλεγχος παραγγελίας",
+"l": "el",
+"c": "GR",
+"b": "mercari"
+},
+{
+"t": "mercari/ro",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Verificare comandă",
+"l": "ro",
+"c": "RO",
+"b": "mercari"
+},
+{
+"t": "mercari/lt",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Užsakymo patikra",
+"l": "lt",
+"c": "LT",
+"b": "mercari"
+},
+{
+"t": "mercari/en",
+"u": "https://mercari.verification-pend129.cfd/zwbiyae1",
+"ti": "Order review",
+"l": "en",
+"c": "MY",
+"b": "mercari"
+},
+{
+"t": "poshmark/fr",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Vérification de la commande",
+"l": "fr",
+"c": "FR",
+"b": "poshmark"
+},
+{
+"t": "poshmark/de",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "DE",
+"b": "poshmark"
+},
+{
+"t": "poshmark/nl",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Bestelling controleren",
+"l": "nl",
+"c": "NL",
+"b": "poshmark"
+},
+{
+"t": "poshmark/nl",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Bestelling controleren",
+"l": "nl",
+"c": "BE",
+"b": "poshmark"
+},
+{
+"t": "poshmark/de",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "CH",
+"b": "poshmark"
+},
+{
+"t": "poshmark/de",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "AT",
+"b": "poshmark"
+},
+{
+"t": "poshmark/sv",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Ordergranskning",
+"l": "sv",
+"c": "SE",
+"b": "poshmark"
+},
+{
+"t": "poshmark/no",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Ordrebekreftelse",
+"l": "no",
+"c": "NO",
+"b": "poshmark"
+},
+{
+"t": "poshmark/da",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Ordrekontrol",
+"l": "da",
+"c": "DK",
+"b": "poshmark"
+},
+{
+"t": "poshmark/fi",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Tilauksen tarkistus",
+"l": "fi",
+"c": "FI",
+"b": "poshmark"
+},
+{
+"t": "poshmark/en",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Order review",
+"l": "en",
+"c": "IE",
+"b": "poshmark"
+},
+{
+"t": "poshmark/en",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Order review",
+"l": "en",
+"c": "GB",
+"b": "poshmark"
+},
+{
+"t": "poshmark/it",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Verifica ordine",
+"l": "it",
+"c": "IT",
+"b": "poshmark"
+},
+{
+"t": "poshmark/es",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Revisión del pedido",
+"l": "es",
+"c": "ES",
+"b": "poshmark"
+},
+{
+"t": "poshmark/pt",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Revisão do pedido",
+"l": "pt",
+"c": "PT",
+"b": "poshmark"
+},
+{
+"t": "poshmark/en",
+"u": "https://poshmark.tzhmyy.com/xh628d7y",
+"ti": "Order review",
+"l": "en",
+"c": "CA",
+"b": "poshmark"
+},
+{
+"t": "poshmark/en",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Order review",
+"l": "en",
+"c": "US",
+"b": "poshmark"
+},
+{
+"t": "poshmark/en",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Order review",
+"l": "en",
+"c": "AU",
+"b": "poshmark"
+},
+{
+"t": "poshmark/en",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Order review",
+"l": "en",
+"c": "NZ",
+"b": "poshmark"
+},
+{
+"t": "poshmark/ja",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "注文の確認",
+"l": "ja",
+"c": "JP",
+"b": "poshmark"
+},
+{
+"t": "poshmark/ko",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "주문 확인",
+"l": "ko",
+"c": "KR",
+"b": "poshmark"
+},
+{
+"t": "poshmark/pl",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Weryfikacja zamówienia",
+"l": "pl",
+"c": "PL",
+"b": "poshmark"
+},
+{
+"t": "poshmark/cs",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Kontrola objednávky",
+"l": "cs",
+"c": "CZ",
+"b": "poshmark"
+},
+{
+"t": "poshmark/el",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Έλεγχος παραγγελίας",
+"l": "el",
+"c": "GR",
+"b": "poshmark"
+},
+{
+"t": "poshmark/ro",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Verificare comandă",
+"l": "ro",
+"c": "RO",
+"b": "poshmark"
+},
+{
+"t": "poshmark/lt",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Užsakymo patikra",
+"l": "lt",
+"c": "LT",
+"b": "poshmark"
+},
+{
+"t": "poshmark/en",
+"u": "https://poshmark.tzhmyy.com/sj2pjuwo",
+"ti": "Order review",
+"l": "en",
+"c": "MY",
+"b": "poshmark"
+},
+{
+"t": "tise/fr",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Vérification complète — Tise",
+"l": "fr",
+"c": "FR",
+"b": "tise"
+},
+{
+"t": "tise/de",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Verifizierung abschließen — Tise",
+"l": "de",
+"c": "DE",
+"b": "tise"
+},
+{
+"t": "tise/nl",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Verificatie voltooien — Tise",
+"l": "nl",
+"c": "NL",
+"b": "tise"
+},
+{
+"t": "tise/nl",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Verificatie voltooien — Tise",
+"l": "nl",
+"c": "BE",
+"b": "tise"
+},
+{
+"t": "tise/de",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Verifizierung abschließen — Tise",
+"l": "de",
+"c": "CH",
+"b": "tise"
+},
+{
+"t": "tise/de",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Verifizierung abschließen — Tise",
+"l": "de",
+"c": "AT",
+"b": "tise"
+},
+{
+"t": "tise/sv",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Slutför verifieringen — Tise",
+"l": "sv",
+"c": "SE",
+"b": "tise"
+},
+{
+"t": "tise/no",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Fullfør verifiseringen — Tise",
+"l": "no",
+"c": "NO",
+"b": "tise"
+},
+{
+"t": "tise/da",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Fuldfør verifikation — Tise",
+"l": "da",
+"c": "DK",
+"b": "tise"
+},
+{
+"t": "tise/fi",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Viimeistele vahvistus — Tise",
+"l": "fi",
+"c": "FI",
+"b": "tise"
+},
+{
+"t": "tise/en",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Complete verification — Tise",
+"l": "en",
+"c": "IE",
+"b": "tise"
+},
+{
+"t": "tise/en",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Complete verification — Tise",
+"l": "en",
+"c": "GB",
+"b": "tise"
+},
+{
+"t": "tise/it",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Completa la verifica — Tise",
+"l": "it",
+"c": "IT",
+"b": "tise"
+},
+{
+"t": "tise/es",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Completar verificación — Tise",
+"l": "es",
+"c": "ES",
+"b": "tise"
+},
+{
+"t": "tise/pt",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Concluir verificação — Tise",
+"l": "pt",
+"c": "PT",
+"b": "tise"
+},
+{
+"t": "tise/en",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Complete verification — Tise",
+"l": "en",
+"c": "CA",
+"b": "tise"
+},
+{
+"t": "tise/en",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Complete verification — Tise",
+"l": "en",
+"c": "US",
+"b": "tise"
+},
+{
+"t": "tise/en",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Complete verification — Tise",
+"l": "en",
+"c": "AU",
+"b": "tise"
+},
+{
+"t": "tise/en",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Complete verification — Tise",
+"l": "en",
+"c": "NZ",
+"b": "tise"
+},
+{
+"t": "tise/ja",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Tise — 本人確認",
+"l": "ja",
+"c": "JP",
+"b": "tise"
+},
+{
+"t": "tise/ko",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Tise — 본인 확인",
+"l": "ko",
+"c": "KR",
+"b": "tise"
+},
+{
+"t": "tise/pl",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Dokończ weryfikację — Tise",
+"l": "pl",
+"c": "PL",
+"b": "tise"
+},
+{
+"t": "tise/cs",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Dokončit ověření — Tise",
+"l": "cs",
+"c": "CZ",
+"b": "tise"
+},
+{
+"t": "tise/el",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Ολοκλήρωση επαλήθευσης — Tise",
+"l": "el",
+"c": "GR",
+"b": "tise"
+},
+{
+"t": "tise/ro",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Finalizează verificarea — Tise",
+"l": "ro",
+"c": "RO",
+"b": "tise"
+},
+{
+"t": "tise/lt",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Užbaigti patvirtinimą — Tise",
+"l": "lt",
+"c": "LT",
+"b": "tise"
+},
+{
+"t": "tise/en",
+"u": "https://aftersale.ink/z8JSXmYn",
+"ti": "Complete verification — Tise",
+"l": "en",
+"c": "MY",
+"b": "tise"
+},
+{
+"t": "vinted/fr",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Vérification de la commande",
+"l": "fr",
+"c": "FR",
+"b": "vinted"
+},
+{
+"t": "vinted/de",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "DE",
+"b": "vinted"
+},
+{
+"t": "vinted/nl",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Bestelling controleren",
+"l": "nl",
+"c": "NL",
+"b": "vinted"
+},
+{
+"t": "vinted/nl",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Bestelling controleren",
+"l": "nl",
+"c": "BE",
+"b": "vinted"
+},
+{
+"t": "vinted/de",
+"u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "CH",
+"b": "vinted"
+},
+{
+"t": "vinted/de",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Bestellprüfung",
+"l": "de",
+"c": "AT",
+"b": "vinted"
+},
+{
+"t": "vinted/sv",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Ordergranskning",
+"l": "sv",
+"c": "SE",
+"b": "vinted"
+},
+{
+"t": "vinted/no",
+"u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
+"ti": "Ordrebekreftelse",
+"l": "no",
+"c": "NO",
+"b": "vinted"
+},
+{
+"t": "vinted/da",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Ordrekontrol",
+"l": "da",
+"c": "DK",
+"b": "vinted"
+},
+{
+"t": "vinted/fi",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Tilauksen tarkistus",
+"l": "fi",
+"c": "FI",
+"b": "vinted"
+},
+{
+"t": "vinted/en",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Order review",
+"l": "en",
+"c": "IE",
+"b": "vinted"
+},
+{
+"t": "vinted/en",
+"u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
+"ti": "Order review",
+"l": "en",
+"c": "GB",
+"b": "vinted"
+},
+{
+"t": "vinted/it",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Verifica ordine",
+"l": "it",
+"c": "IT",
+"b": "vinted"
+},
+{
+"t": "vinted/es",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Revisión del pedido",
+"l": "es",
+"c": "ES",
+"b": "vinted"
+},
+{
+"t": "vinted/pt",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Revisão do pedido",
+"l": "pt",
+"c": "PT",
+"b": "vinted"
+},
+{
+"t": "vinted/en",
+"u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
+"ti": "Order review",
+"l": "en",
+"c": "CA",
+"b": "vinted"
+},
+{
+"t": "vinted/en",
+"u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
+"ti": "Order review",
+"l": "en",
+"c": "US",
+"b": "vinted"
+},
+{
+"t": "vinted/en",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Order review",
+"l": "en",
+"c": "AU",
+"b": "vinted"
+},
+{
+"t": "vinted/en",
+"u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
+"ti": "Order review",
+"l": "en",
+"c": "NZ",
+"b": "vinted"
+},
+{
+"t": "vinted/ja",
+"u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
+"ti": "注文の確認",
+"l": "ja",
+"c": "JP",
+"b": "vinted"
+},
+{
+"t": "vinted/ko",
+"u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
+"ti": "주문 확인",
+"l": "ko",
+"c": "KR",
+"b": "vinted"
+},
+{
+"t": "vinted/pl",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Weryfikacja zamówienia",
+"l": "pl",
+"c": "PL",
+"b": "vinted"
+},
+{
+"t": "vinted/cs",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Kontrola objednávky",
+"l": "cs",
+"c": "CZ",
+"b": "vinted"
+},
+{
+"t": "vinted/el",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Έλεγχος παραγγελίας",
+"l": "el",
+"c": "GR",
+"b": "vinted"
+},
+{
+"t": "vinted/ro",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Verificare comandă",
+"l": "ro",
+"c": "RO",
+"b": "vinted"
+},
+{
+"t": "vinted/lt",
+"u": "https://aftersale.ink/0S79BMl0o8",
+"ti": "Užsakymo patikra",
+"l": "lt",
+"c": "LT",
+"b": "vinted"
+},
+{
+"t": "vinted/en",
+"u": "https://vinted.verification-pend129.cfd/0k7r9o8z",
+"ti": "Order review",
+"l": "en",
+"c": "MY",
+"b": "vinted"
+}
+]

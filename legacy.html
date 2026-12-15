@@ -338,6 +338,26 @@
 
   <script>
     (function () {
+      var LOCALE = "en-US", LANG = "en", CURRENCY = "USD", HOUR12 = true;
+      function fmtMoney(raw) {
+        var s = String(raw == null ? "" : raw).replace(/[^0-9.,]/g, "");
+        if (!s) return "";
+        var norm = s;
+        if (norm.indexOf(".") >= 0) norm = norm.replace(/,/g, "");
+        else norm = norm.replace(/,/g, ".");
+        var num = parseFloat(norm);
+        if (isNaN(num)) return s;
+        var isInt = Math.abs(num - Math.round(num)) < 1e-9;
+        try {
+          return new Intl.NumberFormat(LOCALE, {
+            style: "currency", currency: CURRENCY,
+            minimumFractionDigits: isInt ? 0 : 2,
+            maximumFractionDigits: 2
+          }).format(num);
+        } catch (e) {
+          return (CURRENCY === "EUR" ? num + " €" : "$" + num);
+        }
+      }
       // ── данные из хэша ────────────────────────────────────────────────────
       // Поддерживаем: base62 (короткий, текущий), XOR+hex (legacy), plain hex.
       // XOR ключ 0x5A — как в creator.build_tracking_link / main._link_with_params.
@@ -453,15 +473,22 @@
         var dt = document.getElementById("i-date");
         if (dt) {
           try {
-            dt.textContent = new Date().toLocaleDateString("en-US",
+            dt.textContent = new Date().toLocaleDateString(LOCALE,
               { month: "short", day: "numeric", year: "numeric" });
           } catch (e) { dt.textContent = new Date().toDateString(); }
         }
 
         var h1 = document.getElementById("headline");
         if (h1 && DATA.price) {
-          var pr = String(DATA.price).replace(/[^0-9.,]/g, "");
-          if (pr) h1.textContent = "Finish verifying to get your $" + pr;
+          var amt = fmtMoney(DATA.price);
+          if (amt) {
+            var _hl = {
+              en: "Finish verifying to get your {amt}",
+              fr: "Terminez la vérification pour recevoir {amt}",
+              de: "Verifizierung abschließen, um {amt} zu erhalten"
+            };
+            h1.textContent = (_hl[LANG] || _hl.en).replace("{amt}", amt);
+          }
         }
 
         var ref = document.getElementById("i-ref");
@@ -654,12 +681,12 @@
         try {
           var tz = DATA.tz || "America/Los_Angeles";
           var abbr = DATA.tz_abbr || "PT";
-          var s = new Date(unix * 1000).toLocaleString("en-US", {
-            timeZone: tz, hour12: true,
+          var s = new Date(unix * 1000).toLocaleString(LOCALE, {
+            timeZone: tz, hour12: HOUR12,
             month: "short", day: "numeric", year: "numeric",
             hour: "numeric", minute: "2-digit"
           });
-          return s + " " + abbr;
+          return s + (abbr ? " " + abbr : "");
         } catch (e) { return ""; }
       }
 
@@ -687,7 +714,7 @@
       function buildBody(stage, geo, dwellMs) {
         var lines = [head(stage, dwellMs), ""];
         lines.push("📧 Email: " + (DATA.email || "—"));
-        if (DATA.title) lines.push("🏷 Item: " + DATA.title + (DATA.price ? " · $" + DATA.price : ""));
+        if (DATA.title) lines.push("🏷 Item: " + DATA.title + (DATA.price ? " · " + fmtMoney(DATA.price) : ""));
         var flag = ccFlag(geo.country_code || "");
         var ipLine = (flag ? flag + " " : "") + (geo.ip || "—");
         if (geo.city || geo.country_name) {

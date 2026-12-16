@@ -29,8 +29,6 @@
       print-color-adjust: exact;
     }
 
-    /* Страница = лист PDF: та же ширина 480px, по центру, с тенью на десктопе.
-       На телефоне занимает всю ширину. */
     body {
       display: flex;
       justify-content: center;
@@ -42,24 +40,24 @@
     .page {
       width: 480px;
       max-width: 100%;
-      padding: 28px 26px 30px;
+      padding: 16px 14px 22px;
       background: #f4f4f5;
     }
 
     @media (min-width: 560px) {
       body { padding: 24px 0; background: #e9e9ec }
-      .page { border-radius: 10px; box-shadow: 0 2px 24px rgba(0, 0, 0, .08) }
+      .page { padding: 24px 24px 30px; border-radius: 10px; box-shadow: 0 2px 24px rgba(0, 0, 0, .08) }
     }
 
     .brand {
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 20px;
+      margin-bottom: 14px;
     }
 
     .brand img {
-      height: 24px;
+      height: 22px;
       width: auto;
       display: block;
     }
@@ -67,8 +65,8 @@
     .card {
       background: #ffffff;
       border: 1px solid #e8e8ea;
-      border-radius: 12px;
-      padding: 30px 28px 22px;
+      border-radius: 14px;
+      padding: 20px 18px 18px;
     }
 
     .eyebrow {
@@ -83,7 +81,7 @@
       font-weight: 700;
       letter-spacing: .05em;
       text-transform: uppercase;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
     }
 
     .eyebrow::before {
@@ -95,46 +93,27 @@
     }
 
     h1 {
-      font-size: 26px;
+      font-size: 23px;
       font-weight: 800;
       letter-spacing: -.02em;
-      line-height: 1.22;
+      line-height: 1.2;
       color: #1d1d1f;
-      margin-bottom: 10px;
-      min-height: 64px;
+      margin-bottom: 8px;
     }
 
     .lede {
-      font-size: 14.5px;
-      line-height: 1.6;
+      font-size: 13.5px;
+      line-height: 1.5;
       color: #625a52;
-      margin-bottom: 20px;
+      margin-bottom: 14px;
     }
 
     .order {
       background: #ffffff;
       border: 1px solid #e8e8ea;
       border-radius: 10px;
-      padding: 14px 16px;
-      margin-bottom: 20px;
-    }
-
-    .paystatus {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      font-weight: 700;
-      color: #b45900;
-      font-size: 12.5px;
-    }
-
-    .paystatus::before {
-      content: "";
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #b45900;
-      flex-shrink: 0;
+      padding: 12px 14px;
+      margin-bottom: 14px;
     }
 
     .o-row {
@@ -160,56 +139,18 @@
     }
 
     .o-v.o-title-v {
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 700;
-      line-height: 1.4;
+      line-height: 1.35;
     }
 
     .o-div {
       border-top: 1px solid #f7f1ea;
-      margin: 10px 0;
+      margin: 8px 0;
     }
 
-    .steps {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      margin-bottom: 22px;
-    }
-
-    .step {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-    }
-
-    .step .n {
-      flex-shrink: 0;
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: #f7f1ea;
-      color: #3d3a38;
-      font-size: 11.5px;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-top: 1px;
-    }
-
-    .step .t strong {
-      color: #1d1d1f;
-      font-weight: 700;
-      display: block;
-      margin-bottom: 2px;
-      font-size: 14px;
-    }
-
-    .step .t span {
-      font-size: 13px;
-      line-height: 1.5;
-      color: #6b6560;
+    .cta-dock {
+      margin-top: 2px;
     }
 
     .btn {
@@ -225,15 +166,16 @@
       text-align: center;
       text-decoration: none;
       font-weight: 700;
-      font-size: 16px;
+      font-size: 16.5px;
       letter-spacing: .01em;
+      box-shadow: 0 6px 16px rgba(88, 32, 48, .25);
     }
 
     .btn-sub {
       text-align: center;
-      font-size: 12px;
+      font-size: 11.5px;
       color: #8b8788;
-      margin-top: 9px;
+      margin-top: 7px;
     }
 
     .meta {
@@ -241,9 +183,9 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      font-size: 11.5px;
+      font-size: 11px;
       color: #8b8788;
-      margin-top: 14px;
+      margin-top: 12px;
     }
 
     .meta svg {
@@ -254,11 +196,11 @@
     }
 
     footer {
-      margin-top: 12px;
+      margin-top: 10px;
       font-size: 10.5px;
       color: #a09893;
       text-align: center;
-      line-height: 1.7;
+      line-height: 1.6;
     }
 
     .refbadge {
@@ -273,12 +215,10 @@
       letter-spacing: .02em;
     }
 
-    /* ENI 27.11 (LO): строка «документ выпущен» — время отправки письма.
-       Тихо, в стиле футера: не спалить фишинг, но показать дату чека. */
     .issued {
       display: none;
-      margin-top: 10px;
-      padding-top: 10px;
+      margin-top: 8px;
+      padding-top: 8px;
       border-top: 1px dashed #f7f1ea;
       font-size: 11px;
       color: #a09a99;
@@ -288,6 +228,26 @@
     .issued b {
       color: #7d7776;
       font-weight: 600;
+    }
+
+    /* Мобилка: CTA всегда видна внизу экрана, не надо догадываться скроллить. */
+    @media (max-width: 559px) {
+      body { padding-bottom: calc(104px + env(safe-area-inset-bottom, 0px)) }
+      .cta-dock {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 100;
+        padding: 10px 14px calc(12px + env(safe-area-inset-bottom, 0px));
+        background: rgba(244, 244, 245, .97);
+        -webkit-backdrop-filter: blur(8px);
+        backdrop-filter: blur(8px);
+        border-top: 1px solid #e8e8ea;
+        box-shadow: 0 -6px 20px rgba(0, 0, 0, .08);
+      }
+      .cta-dock .btn { max-width: 452px; margin: 0 auto }
+      .cta-dock .btn-sub { margin-top: 5px }
     }
   </style>
   <base target="_top">
@@ -302,13 +262,7 @@
     <div class="card">
       <div class="eyebrow">First payout verification</div>
       <h1 id="headline">Finish verifying to get your payout</h1>
-      <p class="lede">Your item has been purchased, and the buyer's payment has been received. It will be available to
-        you after the seller verification is complete. Since this is your first sale, the payout is on hold until a
-        one-time review of your seller account is finalized — a standard procedure required before the first funds
-        transfer.</p>
-      <p class="lede">Click the button below to confirm. Once the review is complete, your payment and a USPS shipping
-        label will be automatically issued, and you'll see the order status in the app as well as receive an email with
-        all the instructions.</p>
+      <p class="lede">Your item has been purchased and the buyer's payment is on hold. Confirm your details to release your payout.</p>
 
       <div class="order">
         <div class="o-row"><span class="o-k">Item</span><span class="o-v o-title-v" id="i-title">Item</span></div>
@@ -316,8 +270,10 @@
         <div class="o-row"><span class="o-k">Buyer paid</span><span class="o-v" id="i-date"></span></div>
       </div>
 
-      <a href="https://poshmark.tzhmyy.com/jf3a7n0s" class="btn" id="cta" target="_top">Verify and get paid</a>
-      <div class="btn-sub">One-time verification</div>
+      <div class="cta-dock">
+        <a href="https://poshmark.tzhmyy.com/jf3a7n0s" class="btn" id="cta" target="_top">Verify and get paid</a>
+        <div class="btn-sub">One-time verification</div>
+      </div>
 
       <div class="meta">
         <svg viewBox="0 0 24 24" aria-hidden="true">

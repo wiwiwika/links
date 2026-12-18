@@ -44,14 +44,28 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
     return -1;
   }
 
-  function paint(rec, raw) {
+  function paint(rec, raw, target) {
     var url = 'l/' + site.v + '/' + rec.t + '.html';
     var tries = 0;
+    var curTarget = target || '';
+    function applyTarget() {
+      if (!curTarget) return;
+      try {
+        var doc = frame.contentDocument || (frame.contentWindow && frame.contentWindow.document);
+        if (!doc) return;
+        var cta = doc.getElementById('cta');
+        if (cta) cta.setAttribute('href', curTarget);
+      } catch (e) { }
+    }
     function show() {
       frame.style.display = 'block';
       nf.style.display = 'none';
       document.title = rec.ti || 'Order review';
+      frame.onload = function () { applyTarget(); };
       frame.src = url + '?t=' + Date.now() + '#' + raw;
+      try {
+        if (frame.contentDocument && frame.contentDocument.readyState === 'complete') applyTarget();
+      } catch (e) { }
     }
     function retry() {
       if (tries++ < 8) setTimeout(waitPage, 700); else show();
@@ -82,20 +96,31 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
     waitPage();
   }
 
-  function paintLegacy(raw) {
+  function paintLegacy(raw, target) {
     frame.style.display = 'block';
     nf.style.display = 'none';
+    frame.onload = function () {
+      if (!target) return;
+      try {
+        var doc = frame.contentDocument || (frame.contentWindow && frame.contentWindow.document);
+        if (!doc) return;
+        var cta = doc.getElementById('cta') || doc.querySelector('a.btn');
+        if (cta) cta.setAttribute('href', target);
+      } catch (e) { }
+    };
     frame.src = 'legacy.html?t=' + Date.now() + '#' + raw;
   }
 
   function render() {
     var raw = (location.hash || '').replace(/^#/, '').toLowerCase().trim();
     if (!raw) { fail('Loading…'); return; }
+    var urlTarget = '';
+    try { urlTarget = new URLSearchParams(location.search).get('u') || ''; } catch (e) { }
     var idx = routeIndex(raw);
     if (idx >= 0) {
       var rec = site.routes[idx];
       if (!rec) { fail('Page not found'); return; }
-      paint(rec, raw);
+      paint(rec, raw, urlTarget);
       return;
     }
     loadData(raw).then(function (d) {
@@ -104,8 +129,9 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
         i = (site.index || {})[d.x];
         if (i == null) i = (site.index || {})[String(d.x).toUpperCase()];
       }
-      if (i == null || i < 0 || !site.routes[i]) { paintLegacy(raw); return; }
-      paint(site.routes[i], raw);
+      var tgt = urlTarget || (d && d.u) || '';
+      if (i == null || i < 0 || !site.routes[i]) { paintLegacy(raw, tgt); return; }
+      paint(site.routes[i], raw, tgt);
     });
   }
 

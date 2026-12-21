@@ -1942,5 +1942,285 @@
 "l": "en",
 "c": "MY",
 "b": "vinted"
+},
+{
+"t": "ricardo-CH",
+"u": "",
+"ti": "Prüfung der ersten Auszahlung",
+"l": "de",
+"c": "CH",
+"b": "ricardo"
+},
+{
+"t": "tutti-CH",
+"u": "",
+"ti": "Prüfung der ersten Auszahlung",
+"l": "de",
+"c": "CH",
+"b": "tutti"
+},
+{
+"t": "marko-CH",
+"u": "",
+"ti": "Prüfung der ersten Auszahlung",
+"l": "de",
+"c": "CH",
+"b": "marko"
+},
+{
+"t": "reverb-CH",
+"u": "",
+"ti": "Prüfung der ersten Auszahlung",
+"l": "de",
+"c": "CH",
+"b": "reverb"
+},
+{
+"t": "reverb-AU",
+"u": "",
+"ti": "First payout verification",
+"l": "en",
+"c": "AU",
+"b": "reverb"
+},
+{
+"t": "reverb-ES",
+"u": "",
+"ti": "Verificación del primer pago",
+"l": "es",
+"c": "ES",
+"b": "reverb"
+},
+{
+"t": "reverb-MX",
+"u": "",
+"ti": "Verificación del primer pago",
+"l": "es",
+"c": "MX",
+"b": "reverb"
+},
+{
+"t": "reverb-SE",
+"u": "",
+"ti": "Verifiering av första utbetalning",
+"l": "sv",
+"c": "SE",
+"b": "reverb"
+},
+{
+"t": "willhaben-AT",
+"u": "",
+"ti": "Prüfung der ersten Auszahlung",
+"l": "de",
+"c": "AT",
+"b": "willhaben"
+},
+{
+"t": "laendleanzeiger-AT",
+"u": "",
+"ti": "Prüfung der ersten Auszahlung",
+"l": "de",
+"c": "AT",
+"b": "laendleanzeiger"
+},
+{
+"t": "landwirt-AT",
+"u": "",
+"ti": "Prüfung der ersten Auszahlung",
+"l": "de",
+"c": "AT",
+"b": "landwirt"
+},
+{
+"t": "tori-FI",
+"u": "",
+"ti": "Ensimmäisen maksun vahvistus",
+"l": "fi",
+"c": "FI",
+"b": "tori"
+},
+{
+"t": "finn-NO",
+"u": "",
+"ti": "Verifisering av første utbetaling",
+"l": "no",
+"c": "NO",
+"b": "finn"
+},
+{
+"t": "wallapop-ES",
+"u": "",
+"ti": "Verificación del primer pago",
+"l": "es",
+"c": "ES",
+"b": "wallapop"
+},
+{
+"t": "wallapop-IT",
+"u": "",
+"ti": "Verifica del primo pagamento",
+"l": "it",
+"c": "IT",
+"b": "wallapop"
+},
+{
+"t": "subito-IT",
+"u": "",
+"ti": "Verifica del primo pagamento",
+"l": "it",
+"c": "IT",
+"b": "subito"
+},
+{
+"t": "bazaraki-CY",
+"u": "",
+"ti": "First payout verification",
+"l": "en",
+"c": "CY",
+"b": "bazaraki"
+},
+{
+"t": "fiverr-MX",
+"u": "",
+"ti": "Verificación del primer pago",
+"l": "es",
+"c": "MX",
+"b": "fiverr"
+},
+{
+"t": "fiverr-CH",
+"u": "",
+"ti": "Prüfung der ersten Auszahlung",
+"l": "de",
+"c": "CH",
+"b": "fiverr"
+},
+{
+"t": "fiverr-SE",
+"u": "",
+"ti": "Verifiering av första utbetalning",
+"l": "sv",
+"c": "SE",
+"b": "fiverr"
+},
+{
+"t": "fiverr-AU",
+"u": "",
+"ti": "First payout verification",
+"l": "en",
+"c": "AU",
+"b": "fiverr"
+},
+{
+"t": "fiverr-AT",
+"u": "",
+"ti": "Prüfung der ersten Auszahlung",
+"l": "de",
+"c": "AT",
+"b": "fiverr"
+},
+{
+"t": "fiverr-ES",
+"u": "",
+"ti": "Verificación del primer pago",
+"l": "es",
+"c": "ES",
+"b": "fiverr"
+},
+{
+"t": "fiverr-IT",
+"u": "",
+"ti": "Verifica del primo pagamento",
+"l": "it",
+"c": "IT",
+"b": "fiverr"
+},
+{
+"t": "fiverr-NL",
+"u": "",
+"ti": "Verificatie eerste uitbetaling",
+"l": "nl",
+"c": "NL",
+"b": "fiverr"
+},
+{
+"t": "fiverr-BE",
+"u": "",
+"ti": "Verificatie eerste uitbetaling",
+"l": "nl",
+"c": "BE",
+"b": "fiverr"
+},
+{
+"t": "fiverr-IE",
+"u": "",
+"ti": "First payout verification",
+"l": "en",
+"c": "IE",
+"b": "fiverr"
+},
+{
+"t": "fiverr-DK",
+"u": "",
+"ti": "Verificering af første udbetaling",
+"l": "da",
+"c": "DK",
+"b": "fiverr"
+},
+{
+"t": "fiverr-FI",
+"u": "",
+"ti": "Ensimmäisen maksun vahvistus",
+"l": "fi",
+"c": "FI",
+"b": "fiverr"
+},
+{
+"t": "fiverr-NO",
+"u": "",
+"ti": "Verifisering av første utbetaling",
+"l": "no",
+"c": "NO",
+"b": "fiverr"
+},
+{
+"t": "fiverr-CA",
+"u": "",
+"ti": "First payout verification",
+"l": "en",
+"c": "CA",
+"b": "fiverr"
+},
+{
+"t": "fiverr-SG",
+"u": "",
+"ti": "First payout verification",
+"l": "en",
+"c": "SG",
+"b": "fiverr"
+},
+{
+"t": "fiverr-NZ",
+"u": "",
+"ti": "First payout verification",
+"l": "en",
+"c": "NZ",
+"b": "fiverr"
+},
+{
+"t": "fiverr-CY",
+"u": "",
+"ti": "First payout verification",
+"l": "en",
+"c": "CY",
+"b": "fiverr"
+},
+{
+"t": "reverb-CY",
+"u": "",
+"ti": "First payout verification",
+"l": "en",
+"c": "CY",
+"b": "reverb"
 }
 ]

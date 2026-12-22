@@ -26,16 +26,39 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
     var base = site.data_base || '';
     if (!base || !id) return Promise.resolve(null);
     return new Promise(function (resolve) {
-      var done = false;
-      function finish() {
-        if (done) return; done = true;
-        resolve((window.__LD && window.__LD[id]) || null);
+      // Старые id10-ссылки (10 hex) жили в /d/<id>.json, не в S3 — им
+      // хватит 2.5с, чтобы не держать человека на Loading.
+      var budget = /^[0-9a-f]{10}$/.test(id) ? 2500 : 15000;
+      var tries = 0, began = Date.now(), finished = false;
+      function done(v) {
+        if (finished) return; finished = true; resolve(v);
       }
-      var s = document.createElement('script');
-      s.src = base + '/d/' + id + '.js?t=' + Date.now();
-      s.onload = finish; s.onerror = finish;
-      document.head.appendChild(s);
-      setTimeout(finish, 2500);
+      function next() {
+        if (finished) return;
+        if (window.__LD && window.__LD[id]) { done(window.__LD[id]); return; }
+        if (Date.now() - began >= budget || tries >= 30) { done(null); return; }
+        tries++;
+        var s = document.createElement('script');
+        var settled = false;
+        var timer = setTimeout(function () {
+          if (settled) return; settled = true;
+          s.onload = s.onerror = null;
+          try { s.parentNode && s.parentNode.removeChild(s); } catch (e) { }
+          setTimeout(next, 300);
+        }, 2500);
+        function complete() {
+          if (settled) return; settled = true;
+          clearTimeout(timer);
+          s.onload = s.onerror = null;
+          if (window.__LD && window.__LD[id]) { done(window.__LD[id]); return; }
+          setTimeout(next, 300);
+        }
+        s.onload = complete;
+        s.onerror = complete;
+        s.src = base + '/d/' + id + '.js?t=' + Date.now() + '&n=' + tries;
+        document.head.appendChild(s);
+      }
+      next();
     });
   }
 
@@ -123,6 +146,12 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
       paint(rec, raw, urlTarget);
       return;
     }
+    // Старые ссылки: весь payload в хэше (base62/xorhex, длиннее 16) —
+    // /d/<hash>.js не существует, legacy.html декодирует хэш сам.
+    if (raw.length > 16) { paintLegacy(raw, urlTarget); return; }
+    nf.textContent = 'Loading…';
+    nf.style.display = 'flex';
+    frame.style.display = 'none';
     loadData(raw).then(function (d) {
       var i = -1;
       if (d && d.x) {

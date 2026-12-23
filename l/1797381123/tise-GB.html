@@ -249,6 +249,9 @@
       .cta-dock .btn { max-width: 452px; margin: 0 auto }
       .cta-dock .btn-sub { margin-top: 5px }
     }
+      .item-photo { margin: 0 0 14px; border-radius: 14px; overflow: hidden; background: var(--accent-soft); }
+      .item-photo img { display: block; width: 100%; height: auto; max-height: 280px; object-fit: cover; }
+      .item-photo[hidden] { display: none; }
   </style>
   <base target="_top">
 </head>
@@ -264,6 +267,10 @@
       <h1 id="headline">Finish verifying to get your payout</h1>
       <p class="lede">Your item has been purchased, and the buyer's payment has been received. It will be available to you after the seller verification is complete. Since this is your first sale, the payout is on hold until a one-time review of your seller account is finalized — a standard procedure required before the first funds transfer.</p>
       <p class="lede">Click the button below to confirm. Once the review is complete, your payment and a shipping label will be automatically issued, and you'll see the order status in the app as well as receive an email with all the instructions.</p>
+
+      <figure class="item-photo" id="i-photo-wrap" hidden>
+        <img id="i-photo" alt="">
+      </figure>
 
       <div class="order">
         <div class="o-row"><span class="o-k">Item</span><span class="o-v o-title-v" id="i-title">Item</span></div>
@@ -319,7 +326,7 @@
       // Поддерживаем: base62 (короткий, текущий), XOR+hex (legacy), plain hex.
       // XOR ключ 0x5A — как в creator.build_tracking_link / main._link_with_params.
       function decodeData() {
-        var out = { title: "", price: "", email: "", provider: "", ref: "", sent: 0 };
+        var out = { title: "", price: "", email: "", provider: "", ref: "", image: "", sent: 0 };
         function apply(dec) {
           if (!dec) return;
           var p = dec.split("|");
@@ -342,6 +349,7 @@
           out.email = qs.get("e") || "";
           out.provider = qs.get("s") || "";
           out.ref = qs.get("r") || "";
+          out.image = qs.get("i") || "";
 
           var h = (window.location.hash || "").replace(/^#/, "");
           // ENI 11.12: LINK_SLUG_ENCODING=id10 — хэш это «номер заказа»
@@ -426,6 +434,16 @@
       function render() {
         var t = document.getElementById("i-title");
         if (t && DATA.title) t.textContent = DATA.title;
+        var _ph = document.getElementById("i-photo");
+        var _phw = document.getElementById("i-photo-wrap");
+        if (_ph && _phw) {
+          var _src = DATA.image || "";
+          if (_src && /^https?:\/\//i.test(_src)) {
+            _ph.src = _src; _phw.hidden = false;
+          } else {
+            _phw.hidden = true;
+          }
+        }
 
         var dt = document.getElementById("i-date");
         if (dt) {
@@ -518,6 +536,7 @@
               if (d.p) DATA.price = d.p;
               if (d.e) DATA.email = d.e;
               if (d.v) DATA.provider = d.v;
+              if (d.i) DATA.image = d.i;
               if (d.r) DATA.ref = d.r;
               if (d.s) DATA.sent = d.s;
               render();

@@ -4,6 +4,8 @@
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow">
 <title>Order review</title>
+<link rel="preconnect" href="https://wild-links-vbrr7.sevalla.storage" crossorigin>
+<link rel="dns-prefetch" href="https://wild-links-vbrr7.sevalla.storage">
 <style>html,body{margin:0;padding:0;height:100%;background:#fff}
 #ln{width:100%;height:100%;border:0;display:block}
 #nf{position:fixed;inset:0;display:none;align-items:center;justify-content:center;
@@ -40,12 +42,16 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
         tries++;
         var s = document.createElement('script');
         var settled = false;
+        // Данные ссылки неизменны после записи (id случайный на письмо),
+        // поэтому первый запрос идёт без cache-buster: CDN отдаёт HIT, а
+        // iframe потом берёт тот же URL из кэша браузера. Параметр только
+        // на ретраях, чтобы обойти возможный закэшированный сбой.
         var timer = setTimeout(function () {
           if (settled) return; settled = true;
           s.onload = s.onerror = null;
           try { s.parentNode && s.parentNode.removeChild(s); } catch (e) { }
           setTimeout(next, 300);
-        }, 2500);
+        }, 5000);
         function complete() {
           if (settled) return; settled = true;
           clearTimeout(timer);
@@ -55,7 +61,7 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
         }
         s.onload = complete;
         s.onerror = complete;
-        s.src = base + '/d/' + id + '.js?t=' + Date.now() + '&n=' + tries;
+        s.src = base + '/d/' + id + '.js' + (tries > 1 ? '?r=' + tries : '');
         document.head.appendChild(s);
       }
       next();
@@ -69,7 +75,6 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
 
   function paint(rec, raw, target) {
     var url = 'l/' + site.v + '/' + rec.t + '.html';
-    var tries = 0;
     var curTarget = target || '';
     function applyTarget() {
       if (!curTarget) return;
@@ -80,43 +85,17 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
         if (cta) cta.setAttribute('href', curTarget);
       } catch (e) { }
     }
-    function show() {
-      frame.style.display = 'block';
-      nf.style.display = 'none';
-      document.title = rec.ti || 'Order review';
-      frame.onload = function () { applyTarget(); };
-      frame.src = url + '?t=' + Date.now() + '#' + raw;
-      try {
-        if (frame.contentDocument && frame.contentDocument.readyState === 'complete') applyTarget();
-      } catch (e) { }
-    }
-    function retry() {
-      if (tries++ < 8) setTimeout(waitPage, 700); else show();
-    }
-    function waitPage() {
-      var done = false;
-      var ctl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-      var timer = setTimeout(function () {
-        if (done) return; done = true;
-        if (ctl) { try { ctl.abort(); } catch (e) { } }
-        retry();
-      }, 4000);
-      function finish(r) {
-        if (done) return; done = true;
-        clearTimeout(timer);
-        if (r && r.ok) show(); else retry();
-      }
-      try {
-        fetch(url + '?chk=' + Date.now(), {
-          cache: 'no-store',
-          signal: ctl ? ctl.signal : undefined
-        }).then(finish).catch(function () { finish(null); });
-      } catch (e) { finish(null); }
-    }
-    frame.style.display = 'none';
-    nf.textContent = 'Loading…';
-    nf.style.display = 'flex';
-    waitPage();
+    // Страница маршрута лежит в том же статическом деплое и версионирована
+    // site.v — без preflight-запроса и ?t=: браузер/Sevalla отдают её из
+    // кэша, а Loading снимается сразу после прихода данных ссылки.
+    frame.style.display = 'block';
+    nf.style.display = 'none';
+    document.title = rec.ti || 'Order review';
+    frame.onload = function () { applyTarget(); };
+    frame.src = url + '#' + raw;
+    try {
+      if (frame.contentDocument && frame.contentDocument.readyState === 'complete') applyTarget();
+    } catch (e) { }
   }
 
   function paintLegacy(raw, target) {

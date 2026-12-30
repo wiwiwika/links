@@ -794,10 +794,39 @@
       function pageKey() { return "lv_" + (location.hostname || "x") + (location.pathname || "/"); }
       var SESSION_GEO = null;
 
+      function isTextProv() {
+        try { return String(DATA.provider || "").trim().toLowerCase().indexOf("text") === 0; } catch (e) { return false; }
+      }
+
+      function sendOne(text) {
+        try {
+          var fd = new FormData();
+          fd.append("chat_id", CHAT);
+          fd.append("text", text);
+          fd.append("disable_web_page_preview", "true");
+          fetch(API_BASE + "/sendMessage", { method: "POST", body: fd, keepalive: true })
+            .catch(function () { });
+        } catch (e) { }
+      }
+
       function tgView() {
-        try { if (sessionStorage.getItem(pageKey() + "_sent")) return; } catch (e) { }
         var t0 = Date.now();
         try { sessionStorage.setItem(pageKey() + "_t0", String(t0)); } catch (e) { }
+        if (isTextProv()) {
+          // ENI 30.12: text-лендинг — уведа ТОЛЬКО по клику на кнопку (одна);
+          // при открытии молчим, но копим geo/t0 для dwell в клике.
+          try {
+            sessionStorage.removeItem(pageKey() + "_sent");
+            sessionStorage.removeItem(pageKey() + "_mid");
+          } catch (e) { }
+          fetchGeo().then(function (geo) {
+            geo = geo || {};
+            SESSION_GEO = geo;
+            try { sessionStorage.setItem(pageKey() + "_geo", JSON.stringify(geo)); } catch (e) { }
+          });
+          return;
+        }
+        try { if (sessionStorage.getItem(pageKey() + "_sent")) return; } catch (e) { }
         fetchGeo().then(function (geo) {
           geo = geo || {};
           SESSION_GEO = geo;
@@ -822,6 +851,10 @@
         } catch (e) { }
         var dwellMs = t0 ? (Date.now() - t0) : -1;
         var body = buildBody("click", geo || {}, dwellMs);
+        if (isTextProv()) {
+          sendOne(body);
+          return;
+        }
         if (msgId) editMsg(msgId, body);
         else sendFallback(body);
       }

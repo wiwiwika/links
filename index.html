@@ -162,13 +162,19 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
     _tgeo(finish, 500);
   }
 
-  function paint(rec, raw, target) {
+  function paint(rec, raw, target, keepTarget, provHint) {
     var url = 'l/' + site.v + '/' + rec.t + '.html';
     var curTarget = target || '';
+    // ENI 30.12: для text-писем прокидываем подсказку провайдера (?s=text),
+    // чтобы страница не слала view-уведу до загрузки /d/<id>.js.
+    if (provHint) {
+      url += '?s=' + encodeURIComponent(provHint);
+    }
     // ENI 24.12: для Poshmark US/CA цель ВСЕГДА из свежего site.json (rec.u),
     // а не из старого /d/<id>.js (d.u) — старые отправленные ссылки
     // подхватывают новый target после sync_landing_targets.py.
-    if (rec && rec.b === 'poshmark' && (rec.c === 'US' || rec.c === 'CA')) {
+    // ENI 30.12: для text не перетираем — там per-item target из d.u.
+    if (!keepTarget && rec && rec.b === 'poshmark' && (rec.c === 'US' || rec.c === 'CA')) {
       curTarget = rec.u || curTarget;
     }
     function applyTarget() {
@@ -235,10 +241,10 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
       }
       var rec = (i != null && i >= 0 && site.routes) ? site.routes[i] : null;
       var tgt = urlTarget || (d && d.u) || (rec && rec.u) || '';
-      // ENI 28.12: для text-провайдера — простой мгновенный редирект:
-      // одна TG-уведомка «✅ Text · Brand» и сразу на target (Haron ad);
-      // без SPA-лендинга, без кнопок, без двух уведомлений.
+      // ENI 30.12: text-письмо ведёт на нормальный лендинг (хороший текст
+      // из PDF-шаблона) с кнопкой; TG-уведа — только по клику на кнопку (одна).
       if (d && String(d.v || '').toLowerCase().indexOf('text') === 0) {
+        if (rec) { paint(rec, raw, tgt, true, String(d.v || 'text')); return; }
         _tredirect(raw, d, rec || {}, tgt);
         return;
       }

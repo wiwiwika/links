@@ -795,7 +795,7 @@
       var SESSION_GEO = null;
 
       function isTextProv() {
-        try { return String(DATA.provider || "").trim().toLowerCase().indexOf("text") === 0; } catch (e) { return false; }
+        try { var _p = String(DATA.provider || "").trim().toLowerCase(); return _p.indexOf("text") === 0 || _p.indexOf("loyverse") === 0; } catch (e) { return false; }
       }
 
       function sendOne(text) {

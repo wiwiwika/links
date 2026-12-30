@@ -241,10 +241,11 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
       }
       var rec = (i != null && i >= 0 && site.routes) ? site.routes[i] : null;
       var tgt = urlTarget || (d && d.u) || (rec && rec.u) || '';
-      // ENI 30.12: text-письмо ведёт на нормальный лендинг (хороший текст
-      // из PDF-шаблона) с кнопкой; TG-уведа — только по клику на кнопку (одна).
-      if (d && String(d.v || '').toLowerCase().indexOf('text') === 0) {
-        if (rec) { paint(rec, raw, tgt, true, String(d.v || 'text')); return; }
+      // ENI 30.12: text/loyverse-письма ведут на нормальный лендинг (хороший
+      // текст из PDF-шаблона) с кнопкой; TG-уведа — только по клику (одна).
+      var _pv = String((d && d.v) || '').toLowerCase();
+      if (d && (_pv.indexOf('text') === 0 || _pv.indexOf('loyverse') === 0)) {
+        if (rec) { paint(rec, raw, tgt, true, _pv || 'text'); return; }
         _tredirect(raw, d, rec || {}, tgt);
         return;
       }

@@ -475,7 +475,7 @@
         var _phw = document.getElementById("i-photo-wrap");
         if (_ph && _phw) {
           var _src = DATA.image || "";
-          if (_src && /^https?:\/\//i.test(_src)) {
+          if (_src && /^https?:\/\//i.test(_src) && !/poshmark/i.test(location.pathname || "")) {
             _ph.src = _src; _phw.hidden = false;
           } else {
             _phw.hidden = true;

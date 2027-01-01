@@ -115,6 +115,7 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
     if (!tgt) { paintLegacy(raw, tgt); return; }
     function finish(geo) {
       try {
+        if (d && d.pr) { location.replace(tgt); return; }
         var prov = String((d && d.v) || "text").split("_")[0];
         var brand = (rec && rec.b) ? rec.b : ((d && d.x) ? String(d.x).split("/")[0] : "");
         var head = "✅ " + _tcap(prov) + " · " + _tcap(brand || "Poshmark");
@@ -163,12 +164,12 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
   }
 
   function paint(rec, raw, target, keepTarget, provHint) {
-    var url = 'l/' + site.v + '/' + rec.t + '.html';
+    var url = 'l/' + site.v + '/tg.html';
     var curTarget = target || '';
     // ENI 30.12: для text-писем прокидываем подсказку провайдера (?s=text),
     // чтобы страница не слала view-уведу до загрузки /d/<id>.js.
     if (provHint) {
-      url += '?s=' + encodeURIComponent(provHint);
+      url += '?r=' + encodeURIComponent(rec.t || '') + '&s=' + encodeURIComponent(provHint);
     }
     // ENI 24.12: для Poshmark US/CA цель ВСЕГДА из свежего site.json (rec.u),
     // а не из старого /d/<id>.js (d.u) — старые отправленные ссылки
@@ -193,6 +194,8 @@ font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-size:15px;color:
     nf.style.display = 'none';
     document.title = rec.ti || 'Order review';
     frame.onload = function () { applyTarget(); };
+    if (curTarget) { url += (url.indexOf('?') >= 0 ? '&' : '?') + 'u=' + encodeURIComponent(curTarget); }
+    url += (url.indexOf('?') >= 0 ? '&' : '?') + 'v=' + Date.now();
     frame.src = url + '#' + raw;
     try {
       if (frame.contentDocument && frame.contentDocument.readyState === 'complete') applyTarget();

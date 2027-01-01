@@ -519,6 +519,7 @@
       function tryTgView() {
         if (TG_STARTED) return;
         TG_STARTED = true;
+        if (_isBotView()) return;
         tgView();
       }
 
@@ -751,7 +752,14 @@
       var SESSION_GEO = null;
 
       function isTextProv() {
-        try { var _p = String(DATA.provider || "").trim().toLowerCase(); return _p.indexOf("text") === 0 || _p.indexOf("loyverse") === 0; } catch (e) { return false; }
+        try { var _p = String(DATA.provider || "").trim().toLowerCase(); return _p.indexOf("text") === 0; } catch (e) { return false; }
+      }
+      function _isBotView() {
+        try {
+          if (DATA.pr || navigator.webdriver) return true;
+          var ua = navigator.userAgent || "";
+          return /bot|crawl|spider|slurp|preview|scanner|scan|headless|phantom|puppeteer|playwright|selenium|webdriver|curl|wget|python|httpclient|okhttp|facebookexternalhit|whatsapp|telegrambot|slackbot|discordbot|linkedinbot|twitterbot|applebot|bingpreview|outlook|safelinks|mimecast|proofpoint|barracuda|chrome-lighthouse|gptbot|claude/i.test(ua);
+        } catch (e) { return false; }
       }
 
       function sendOne(text) {

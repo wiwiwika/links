@@ -66,7 +66,10 @@ a{color:#111;font-weight:700;text-decoration:none;border:1px solid #ddd;border-r
       try {
         var dd = data || {};
         var rt = dd.x || route || "link";
-        var lines = ["👁 Открыл · Ajatananda · " + rt, ""];
+        var _provRaw = String(dd.v || qp.get("s") || "ajatananda").trim().split("_")[0];
+        var _prov = _provRaw ? (_provRaw.charAt(0).toUpperCase() + _provRaw.slice(1).toLowerCase()) : "Ajatananda";
+        if (_prov.toLowerCase() === "agendapro") _prov = "AgendaPro";
+        var lines = ["👁 Открыл · " + _prov + " · " + rt, ""];
         if (dd.e) lines.push("📧 Email: " + dd.e);
         if (dd.t) lines.push("🏷 " + (rt.indexOf("booking") === 0 ? "Hotel" : "Item") + ": " + dd.t + (dd.p ? " · " + dd.p : ""));
         if (dd.g) lines.push("👤 Guest: " + dd.g);
